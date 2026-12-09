@@ -1,0 +1,274 @@
+<script>
+    const FALLBACK_DATA = {
+      updatedAt: "2026-12-09 (本地兜底)",
+      marquee: [
+        { pill: "12月融资", cls: "cyan", text: "2026年12月首周全球具身与物理AI单周融资超 $10亿，Rhoda 获 $4.5亿 A轮（HumanoidMegaHub）" },
+        { pill: "国内重磅", cls: "", text: "智元机器人完成数十亿元新一轮融资，刷新12月国内一级市场单笔纪录（东方财富/创投通）" },
+        { pill: "产线落地", cls: "amber", text: "它石智航 A系列工业具身机器人入驻安波福产线，冲刺年底单厂百台部署（中国经营报 12.08）" },
+        { pill: "跨界协同", cls: "cyan", text: "宇树科技携手奕境汽车共研车机一体化具身产品；三星计划明年推首款人形机器人（12.01）" },
+        { pill: "国际联络", cls: "", text: "冰丝带 IREA 联络韩国、日本、德国、英国、墨西哥、古巴、巴西等全球研发与赛事伙伴" }
+      ],
+      kpis: [
+        { label: "2026 YTD 全球融资", count: 32.9, prefix: "$", suffix: "B", decimals: 1, sub: "470轮 · Q4 $4.5B", cls: "" },
+        { label: "Dealroom 人形 VC", count: 11.9, prefix: "$", suffix: "B", decimals: 1, sub: "中国 60% · 美国 12%", cls: "purple" },
+        { label: "中国 H1 具身融资", count: 935, prefix: "¥", suffix: "亿", decimals: 0, sub: "322起 · 京粤沪 79%", cls: "amber" },
+        { label: "宇树科创板市值", count: 2285, prefix: "¥", suffix: "亿", decimals: 0, sub: "H1 出货中国 97%+", cls: "" }
+      ],
+      hotNews: [
+        { rank: 1, title: "12月首周全球具身与物理AI单周融资超 $10亿，Rhoda 获 $4.5亿 A轮", tag: "全球融资", source: "HumanoidMegaHub", date: "2026.12.08", heat: 99 },
+        { rank: 2, title: "智元机器人完成新一轮数十亿元融资，刷新12月国内一级市场单笔纪录", tag: "国内重磅", source: "东方财富·创投通", date: "2026.12.06", heat: 97 },
+        { rank: 3, title: "2026 YTD 全球人形与物理AI累计融资达 $32.9B（470轮），Q4达 $4.5B", tag: "宏观脉冲", source: "HumanoidMegaHub", date: "2026.12.08", heat: 95 },
+        { rank: 4, title: "它石智航 A系列工业具身机器人入驻安波福产线，年底冲刺百台部署", tag: "工业落地", source: "中国经营报", date: "2026.12.08", heat: 92 },
+        { rank: 5, title: "Dyna Robotics 传洽谈 $3亿新轮融资，投后估值或达 $30亿（DCVC领投）", tag: "资本动向", source: "HumanoidMegaHub", date: "2026.12.08", heat: 90 },
+        { rank: 6, title: "五一视界在深圳发布全系具身智能数采硬件（4款头戴）与云边端平台", tag: "数据基建", source: "中国经济网", date: "2026.12.08", heat: 88 },
+        { rank: 7, title: "特斯拉 Fremont 人形产线运行中，目标2027 Q4起实现百万级量产", tag: "产线进展", source: "证券之星研报", date: "2026.12.08", heat: 87 },
+        { rank: 8, title: "宇树科技与奕境汽车达成战略合作，共研“车机一体化”具身产品", tag: "跨界协同", source: "每日经济新闻", date: "2026.12.01", heat: 85 },
+        { rank: 9, title: "星际动力发布商用迎宾人形 Model_A；亚马逊、小米同步推新机型", tag: "新品发布", source: "凤凰网 / 研报", date: "2026.12.08", heat: 83 },
+        { rank: 10, title: "FOFO 签署最高 $300万 训练数据采购协议，首期 $100万 12月交付", tag: "数据交易", source: "Morningstar", date: "2026.12.05", heat: 81 }
+      ],
+      deals: [
+        { co: "Rhoda", round: "2026.12 Series A", amt: "$450M" },
+        { co: "智元机器人 AgiBot", round: "2026.12 新轮融资", amt: "数十亿元" },
+        { co: "Agile Robots (德国)", round: "2026.11 Series F · $8.5B估值", amt: "$500M" },
+        { co: "NEURA Robotics (德国)", round: "2026.06 Series C", amt: "$1.4B" },
+        { co: "Skild AI (美国)", round: "2026.01 Series C · $14B估值", amt: "$1.4B" },
+        { co: "Physical Intelligence (π)", round: "2026.05 Series C · $12B估值", amt: "$1.0B" },
+        { co: "Humanoid (英国)", round: "Series A · €1.1B估值", amt: "€133M" },
+        { co: "Turing (日本)", round: "Series A · 物理AI", amt: "$43M" },
+        { co: "银河通用 Galbot", round: "累计融资 · 估值>¥200亿", amt: "~¥70亿" }
+      ],
+      guestNotes: [
+        { country: "🇲🇽 墨西哥 · Mexico", cls: "mx", author: "Team Pumas · 2026", quote: "“The perfect place for international cooperation and understanding! Bridging cultures while having a nice drink and resting.”", trans: "促进国际合作与理解的绝佳之地！在惬意小酌与休憩中架起文化桥梁。" },
+        { country: "🇨🇺 古巴 · Cuba", cls: "cu", author: "Team Pumas & Cuba", quote: "“El mejor lugar para trabajar mientras tomas un café. La atmosfera para trabajar es super, hay que tener más experiencias así. Abrazo de Team Pumas y también de Cuba.”", trans: "边喝咖啡边工作的最佳场所，氛围超棒！来自 Team Pumas 与古巴的拥抱。" },
+        { country: "🇬🇧 英国 · UK", cls: "uk", author: "Al Sanson", quote: "“Thank you for the help. You are Great. — from Al Sanson 'UK'”", trans: "感谢你们的帮助，你们太棒了！—— 来自英国的 Al Sanson" },
+        { country: "🇰🇷 韩国 · South Korea", cls: "kr", author: "2026.11.25", quote: "“아이스리본… 커피 맛있어요 (2026.11.25)”", trans: "在冰丝带……咖啡很好喝！（2026.11.25）" },
+        { country: "🇦🇪 阿联酋 · UAE", cls: "intl", author: "Ahmed Albreiki", quote: "“NO. 1 Coffee is in IREA. — Ahmed Albreiki”", trans: "第一名的咖啡就在冰丝带具身智能创新工坊（IREA）！" },
+        { country: "🇨🇳 中国 · China", cls: "cn", author: "2026.08.15", quote: "“科技再发达，都在为我们人类的温暖、温度、情感、和眼泪，要不是最重要！！！”", trans: "2026 年 8 月 15 日 · 致敬有温度的人机共融时代" },
+        { country: "🌐 国际战队 · Team", cls: "intl", author: "2026.08.26", quote: "“Nice co-working space for innovation & entertainment. Hope to see more here next time! Thanks for all ur warm support!”", trans: "兼具创新与乐趣的共创空间，期待下次再相聚，感谢热情支持！" },
+        { country: "🌐 国际战队 · Robotics", cls: "intl", author: "2nd Robot...", quote: "“Lovely place for co-space idea generation and general brainstorming. Thank you for having us and for the great coffee!”", trans: "激发创意与头脑风暴的绝佳共创空间，感谢热情接待和超棒的咖啡！" },
+        { country: "🌐 国际选手 · Fellow", cls: "intl", author: "- S. -", quote: "“I'm so glad to encounter my fellows here. Thank you ~ 我很高兴在这里”", trans: "很高兴在这里与同行伙伴相遇，谢谢！" },
+        { country: "🇨🇳 中国 · China", cls: "cn", author: "冰丝带访客", quote: "“空间很安逸，服务很热情，工作之余静下来喝一杯咖啡，很不错 ^_^”", trans: "来自冰丝带日常研发与交流访客的暖心手记" }
+      ],
+      focusRegions: [
+        { name: "北京 · 冰丝带 IREA", desc: "H1 北京市融资 ¥355亿（100起），联络 7 国研发与赛事生态" },
+        { name: "德国 · 慕尼黑 / 麦琴根", desc: "NEURA ($1.4B) 与 Agile Robots ($500M) 领跑欧洲工业具身" },
+        { name: "英国 · 伦敦", desc: "Humanoid 获 €133M A轮；英国选手 Al Sanson 留下感谢寄语" },
+        { name: "日本 & 韩国 · 东亚协同", desc: "日本 Turing ($43M A轮)；三星明年推人形；韩国访客点赞 IREA" },
+        { name: "墨西哥 · 古巴 · 巴西", desc: "拉美与加勒比联络节点；Team Pumas 留下英西双语共创手记" }
+      ]
+    };
+
+    let focusRegions = FALLBACK_DATA.focusRegions;
+
+    function renderAll(data) {
+      // 1. 跑马灯
+      const marqueeEl = document.querySelector(".top-marquee-track");
+      if (marqueeEl && Array.isArray(data.marquee)) {
+        const mHtml = data.marquee.map(m =>
+          `<span class="marquee-tag"><span class="marquee-pill ${m.cls || ''}">${m.pill}</span> ${m.text}</span>`
+        ).join("");
+        marqueeEl.innerHTML = mHtml + mHtml;
+      }
+
+      // 2. KPI 卡片
+      const kpiGrid = document.querySelector(".kpi-grid");
+      if (kpiGrid && Array.isArray(data.kpis)) {
+        kpiGrid.innerHTML = data.kpis.map(k => `
+          <div class="kpi-card">
+            <div class="kpi-label">${k.label}</div>
+            <div class="kpi-val ${k.cls || ''}" data-count="${k.count}" data-prefix="${k.prefix || ''}" data-suffix="${k.suffix || ''}" data-decimals="${k.decimals || 0}">${k.prefix || ''}${k.count}${k.suffix || ''}</div>
+            <div class="kpi-sub">${k.sub}</div>
+          </div>
+        `).join("");
+        animateCounters();
+      }
+
+      // 3. 热点榜
+      const hotTrack = document.getElementById("hotTrack");
+      if (hotTrack && Array.isArray(data.hotNews)) {
+        const hotHtml = data.hotNews.map(item => {
+          const rankClass = item.rank === 1 ? "top1" : item.rank === 2 ? "top2" : item.rank === 3 ? "top3" : "";
+          return `
+            <div class="hot-item">
+              <div class="hot-rank ${rankClass}">${item.rank}</div>
+              <div class="hot-main">
+                <div class="hot-headline">${item.title}</div>
+                <div class="hot-meta"><span class="hot-tag">#${item.tag}</span><span>${item.source}</span><span>${item.date}</span></div>
+              </div>
+              <div class="hot-heat-box">
+                <span class="hot-score">热度 ${item.heat}</span>
+                <div class="heat-bar-bg"><div class="heat-bar-fill" style="width:${item.heat}%;"></div></div>
+              </div>
+            </div>
+          `;
+        }).join("");
+        hotTrack.innerHTML = hotHtml + hotHtml;
+      }
+
+      // 4. 融资列表
+      const dealTrack = document.getElementById("dealTrack");
+      if (dealTrack && Array.isArray(data.deals)) {
+        const dealHtml = data.deals.map(d => `
+          <div class="deal-row">
+            <div><div class="deal-co">${d.co}</div><div class="deal-round">${d.round}</div></div>
+            <div class="deal-amt">${d.amt}</div>
+          </div>
+        `).join("");
+        dealTrack.innerHTML = dealHtml + dealHtml;
+      }
+
+      // 5. 冰丝带留言墙
+      const notesTrack = document.getElementById("notesTrack");
+      if (notesTrack && Array.isArray(data.guestNotes)) {
+        const notesHtml = data.guestNotes.map((n, idx) => `
+          <div class="note-card ${idx % 3 === 0 ? 'highlight' : ''}">
+            <div class="note-top"><span class="note-country ${n.cls}">${n.country}</span><span class="note-author">${n.author}</span></div>
+            <div class="note-quote">${n.quote}</div>
+            <div class="note-trans">${n.trans}</div>
+          </div>
+        `).join("");
+        notesTrack.innerHTML = notesHtml + notesHtml;
+      }
+
+      // 6. 地图焦点轮播
+      if (Array.isArray(data.focusRegions) && data.focusRegions.length > 0) {
+        focusRegions = data.focusRegions;
+      }
+    }
+
+    async function loadRemoteData() {
+      try {
+        const res = await fetch(`./data.json?t=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const json = await res.json();
+        renderAll(json);
+      } catch (err) {
+        console.info("使用内置兜底数据（本地预览或离线状态）：", err.message);
+      }
+    }
+
+    function animateCounters() {
+      document.querySelectorAll(".kpi-val[data-count]").forEach((el) => {
+        const target = parseFloat(el.dataset.count);
+        const prefix = el.dataset.prefix || "";
+        const suffix = el.dataset.suffix || "";
+        const decimals = parseInt(el.dataset.decimals || "0", 10);
+        const duration = 1200;
+        const start = performance.now();
+        function step(now) {
+          const p = Math.min((now - start) / duration, 1);
+          const eased = 1 - Math.pow(1 - p, 3);
+          const cur = (target * eased).toFixed(decimals);
+          const formatted = decimals === 0 ? Number(cur).toLocaleString("en-US") : cur;
+          el.textContent = `${prefix}${formatted}${suffix}`;
+          if (p < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+      });
+    }
+
+    // 先渲染兜底数据，再拉取最新 data.json，之后每 30 分钟自动同步一次
+    renderAll(FALLBACK_DATA);
+    loadRemoteData();
+    setInterval(loadRemoteData, 30 * 60 * 1000);
+    setInterval(animateCounters, 14000);
+
+    let focusIdx = 0;
+    const cityCards = document.querySelectorAll(".china-city");
+    setInterval(() => {
+      focusIdx = (focusIdx + 1) % focusRegions.length;
+      document.getElementById("focusRegionName").textContent = focusRegions[focusIdx].name;
+      document.getElementById("focusRegionDesc").textContent = focusRegions[focusIdx].desc;
+      cityCards.forEach((c, i) => c.classList.toggle("active", i === (focusIdx % cityCards.length)));
+    }, 3500);
+
+    function updateClock() {
+      const now = new Date();
+      const pad = (n) => String(n).padStart(2, "0");
+      document.getElementById("liveClock").textContent =
+        `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())} ${pad(now.getHours())}:${pad(now.getMinutes())}:${pad(now.getSeconds())}`;
+    }
+    updateClock();
+    setInterval(updateClock, 1000);
+
+    let currentRatio = "16x9";
+    let scaleMode = "fit";
+    let cruising = false;
+    let cruiseOffset = 0;
+    let cruiseDir = 1;
+
+    function getTargetSize() {
+      return currentRatio === "9x88" ? { w: 5280, h: 540 } : { w: 1920, h: 1080 };
+    }
+    function fitStage() {
+      const wrapper = document.getElementById("stageWrapper");
+      const { w, h } = getTargetSize();
+      wrapper.style.width = `${w}px`;
+      wrapper.style.height = `${h}px`;
+      if (scaleMode === "native") { wrapper.style.transform = "none"; return; }
+      wrapper.style.transform = `scale(${Math.min(window.innerWidth / w, window.innerHeight / h)})`;
+    }
+    function setRatio(ratio) {
+      currentRatio = ratio;
+      document.getElementById("screenCanvas").classList.toggle("ratio-9x88", ratio === "9x88");
+      document.getElementById("btn16x9").classList.toggle("active", ratio === "16x9");
+      document.getElementById("btn9x88").classList.toggle("active", ratio === "9x88");
+      document.getElementById("btnCruise").style.display = ratio === "9x88" ? "block" : "none";
+      if (ratio !== "9x88" && cruising) toggleCruise();
+      fitStage();
+    }
+    function setScaleMode(mode) {
+      scaleMode = mode;
+      document.getElementById("btnFit").classList.toggle("active", mode === "fit");
+      document.getElementById("btnNative").classList.toggle("active", mode === "native");
+      document.getElementById("viewport").classList.toggle("native-mode", mode === "native");
+      fitStage();
+    }
+    function toggleCruise() {
+      cruising = !cruising;
+      const btn = document.getElementById("btnCruise");
+      btn.textContent = cruising ? "横屏巡航：开" : "横屏巡航：关";
+      btn.classList.toggle("active", cruising);
+      if (cruising && scaleMode !== "native") setScaleMode("native");
+    }
+    function cruiseLoop() {
+      if (cruising && scaleMode === "native" && currentRatio === "9x88") {
+        const vp = document.getElementById("viewport");
+        const maxScroll = Math.max(0, 5280 - window.innerWidth);
+        cruiseOffset += 1.4 * cruiseDir;
+        if (cruiseOffset >= maxScroll) { cruiseOffset = maxScroll; cruiseDir = -1; }
+        if (cruiseOffset <= 0) { cruiseOffset = 0; cruiseDir = 1; }
+        vp.scrollLeft = cruiseOffset;
+      }
+      requestAnimationFrame(cruiseLoop);
+    }
+    requestAnimationFrame(cruiseLoop);
+
+    const dock = document.getElementById("floatingDock");
+    let idleTimer;
+    function resetIdle() {
+      dock.classList.remove("idle");
+      clearTimeout(idleTimer);
+      idleTimer = setTimeout(() => dock.classList.add("idle"), 4000);
+    }
+    function toggleDock() { dock.classList.toggle("expanded"); resetIdle(); }
+    function hideDockCompletely() { dock.classList.remove("expanded"); dock.classList.add("completely-hidden"); }
+
+    document.addEventListener("dblclick", (e) => {
+      if (e.target.closest(".floating-dock")) return;
+      if (dock.classList.contains("completely-hidden")) {
+        dock.classList.remove("completely-hidden");
+        resetIdle();
+      } else {
+        hideDockCompletely();
+      }
+    });
+    dock.addEventListener("mouseenter", resetIdle);
+    window.addEventListener("resize", fitStage);
+    window.addEventListener("keydown", (e) => {
+      if (e.key === "h" || e.key === "H") dock.classList.toggle("completely-hidden");
+    });
+
+    resetIdle();
+    fitStage();
+  </script>

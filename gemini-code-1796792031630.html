@@ -1,4 +1,743 @@
-<script>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>全球具身智能动态视窗 · 冰丝带 IREA | 悬浮控制版 (2026.12)</title>
+  <style>
+    :root {
+      --bg-obsidian: #05070d;
+      --bg-panel: rgba(11, 16, 28, 0.9);
+      --bg-card: rgba(16, 24, 42, 0.84);
+      --border-subtle: rgba(110, 168, 254, 0.18);
+      --neon-cyan: #00f0ff;
+      --neon-purple: #a855f7;
+      --neon-pink: #ec4899;
+      --neon-amber: #f59e0b;
+      --text-primary: #f8fafc;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+      --canvas-w: 1920px;
+      --canvas-h: 1080px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      background: #020308;
+      color: var(--text-primary);
+      font-family: "Inter", "PingFang SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif;
+      overflow: hidden;
+      user-select: none;
+    }
+
+    /* ===== 右上角悬浮控制球 & 展开面板 ===== */
+    .floating-dock {
+      position: fixed;
+      top: 14px;
+      right: 16px;
+      z-index: 9999;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 8px;
+      transition: opacity 0.3s ease, transform 0.3s ease;
+    }
+    .floating-dock.completely-hidden {
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(-12px) scale(0.92);
+    }
+    .floating-dock.idle:not(.expanded) .fab-toggle {
+      opacity: 0.22;
+    }
+    .fab-toggle {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: rgba(10, 16, 32, 0.88);
+      border: 1px solid rgba(0, 240, 255, 0.42);
+      color: var(--neon-cyan);
+      font-size: 18px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.55);
+      transition: all 0.25s ease;
+    }
+    .fab-toggle:hover {
+      opacity: 1 !important;
+      transform: scale(1.06);
+      box-shadow: 0 0 18px rgba(0, 240, 255, 0.35);
+    }
+    .dock-panel {
+      display: none;
+      flex-direction: column;
+      gap: 10px;
+      width: 248px;
+      padding: 12px 14px;
+      background: rgba(8, 12, 24, 0.94);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(0, 240, 255, 0.32);
+      border-radius: 14px;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.72);
+    }
+    .floating-dock.expanded .dock-panel { display: flex; }
+    .dock-section-title { font-size: 11px; color: var(--text-muted); letter-spacing: 0.05em; margin-bottom: 5px; }
+    .dock-btn-group { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+    .ctrl-btn {
+      background: rgba(255, 255, 255, 0.07);
+      color: var(--text-primary);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 8px;
+      padding: 6px 8px;
+      font-size: 12px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      text-align: center;
+    }
+    .ctrl-btn:hover, .ctrl-btn.active {
+      background: rgba(0, 240, 255, 0.18);
+      border-color: var(--neon-cyan);
+      color: var(--neon-cyan);
+      font-weight: 600;
+    }
+    .ctrl-btn.full { grid-column: 1 / -1; }
+    .ctrl-btn.danger { border-color: rgba(236, 72, 153, 0.35); color: #f9a8d4; }
+    .ctrl-btn.danger:hover { background: rgba(236, 72, 153, 0.18); border-color: var(--neon-pink); }
+    .dock-tip { font-size: 11px; color: #64748b; text-align: center; line-height: 1.4; }
+
+    /* ===== 视口与自适应舞台 ===== */
+    .viewport {
+      width: 100vw;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      background: radial-gradient(circle at 50% 50%, #091022 0%, #020308 75%);
+    }
+    .viewport.native-mode { justify-content: flex-start; align-items: flex-start; overflow: auto; }
+    .stage-wrapper { position: relative; width: var(--canvas-w); height: var(--canvas-h); transform-origin: center center; flex-shrink: 0; }
+    .viewport.native-mode .stage-wrapper { transform: none !important; }
+
+    .screen-canvas {
+      width: var(--canvas-w);
+      height: var(--canvas-h);
+      background: var(--bg-obsidian);
+      position: relative;
+      overflow: hidden;
+      display: grid;
+      grid-template-rows: 58px 1fr 34px;
+    }
+    .screen-canvas.ratio-9x88 {
+      --canvas-w: 5280px;
+      --canvas-h: 540px;
+      grid-template-rows: 46px 1fr 30px;
+    }
+
+    .bg-grid {
+      position: absolute; inset: 0;
+      background-image:
+        linear-gradient(rgba(0, 240, 255, 0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 240, 255, 0.035) 1px, transparent 1px);
+      background-size: 48px 48px;
+      pointer-events: none; z-index: 0;
+    }
+    .ambient-glow {
+      position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse 680px 360px at 18% 24%, rgba(0, 240, 255, 0.09), transparent 70%),
+        radial-gradient(ellipse 680px 360px at 82% 24%, rgba(168, 85, 247, 0.09), transparent 70%),
+        radial-gradient(ellipse 760px 360px at 50% 82%, rgba(236, 72, 153, 0.07), transparent 70%);
+      pointer-events: none; z-index: 0;
+    }
+
+    /* ===== 顶栏 ===== */
+    .top-bar {
+      position: relative; z-index: 2;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 22px; background: rgba(6, 10, 20, 0.95);
+      border-bottom: 1px solid var(--border-subtle); gap: 18px;
+    }
+    .brand-cluster { display: flex; align-items: center; gap: 12px; flex-shrink: 0; }
+    .brand-pulse {
+      width: 11px; height: 11px; border-radius: 50%;
+      background: var(--neon-cyan); box-shadow: 0 0 12px var(--neon-cyan);
+      animation: pulseDot 1.8s infinite ease-in-out;
+    }
+    .brand-title {
+      font-size: 20px; font-weight: 800; letter-spacing: 0.05em;
+      background: linear-gradient(90deg, #ffffff 0%, var(--neon-cyan) 55%, var(--neon-purple) 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .brand-sub {
+      font-size: 12px; color: var(--text-secondary);
+      padding: 3px 10px; border: 1px solid rgba(0, 240, 255, 0.3);
+      border-radius: 999px; background: rgba(0, 240, 255, 0.07);
+    }
+
+    .top-marquee-wrap {
+      flex: 1; overflow: hidden; height: 34px; display: flex; align-items: center;
+      mask-image: linear-gradient(90deg, transparent, #000 3%, #000 97%, transparent);
+    }
+    .top-marquee-track {
+      display: flex; align-items: center; gap: 44px; white-space: nowrap;
+      animation: marqueeLeft 44s linear infinite;
+      font-size: 15px; color: #e2e8f0;
+    }
+    .top-marquee-track:hover { animation-play-state: paused; }
+    .marquee-tag { display: inline-flex; align-items: center; gap: 8px; }
+    .marquee-pill {
+      font-size: 11.5px; font-weight: 700; padding: 2px 8px; border-radius: 4px;
+      background: rgba(168, 85, 247, 0.25); color: #e9d5ff; border: 1px solid rgba(168, 85, 247, 0.5);
+    }
+    .marquee-pill.cyan { background: rgba(0, 240, 255, 0.18); color: var(--neon-cyan); border-color: rgba(0, 240, 255, 0.45); }
+    .marquee-pill.amber { background: rgba(245, 158, 11, 0.18); color: #fcd34d; border-color: rgba(245, 158, 11, 0.45); }
+
+    .clock-cluster { display: flex; align-items: center; gap: 10px; flex-shrink: 0; font-variant-numeric: tabular-nums; font-size: 13px; color: var(--text-secondary); }
+    .clock-time { color: var(--neon-cyan); font-weight: 700; font-size: 17px; }
+
+    /* ===== 主体网格：默认 16:9，切换 .ratio-9x88 变为 9:88 超长横屏 ===== */
+    .main-grid {
+      position: relative; z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 12px;
+      padding: 12px 16px;
+      height: 100%;
+      min-height: 0;
+      overflow: hidden;
+    }
+    .screen-canvas.ratio-9x88 .main-grid {
+      grid-template-columns: 1180px 1040px 1420px 1560px;
+      grid-template-rows: minmax(0, 1fr);
+      gap: 14px;
+      padding: 10px 20px;
+    }
+
+    .module-panel {
+      background: var(--bg-panel);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 12px 16px;
+      display: flex; flex-direction: column;
+      min-height: 0; overflow: hidden; position: relative;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+    }
+    .module-panel::before {
+      content: ""; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+      background: linear-gradient(90deg, var(--neon-cyan), var(--neon-purple), transparent);
+      opacity: 0.85;
+    }
+
+    .module-header {
+      display: flex; align-items: center; justify-content: space-between;
+      margin-bottom: 8px; padding-bottom: 6px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.14);
+      flex-shrink: 0;
+    }
+    .module-title-group { display: flex; align-items: baseline; gap: 10px; }
+    .module-num { font-size: 20px; font-weight: 900; color: var(--neon-cyan); }
+    .module-title { font-size: 18px; font-weight: 700; color: #ffffff; letter-spacing: 0.03em; }
+    .module-en { font-size: 12px; color: var(--text-muted); letter-spacing: 0.06em; text-transform: uppercase; }
+    .module-badge {
+      font-size: 12px; padding: 3px 10px; border-radius: 999px;
+      background: rgba(0, 240, 255, 0.12); border: 1px solid rgba(0, 240, 255, 0.34); color: var(--neon-cyan);
+    }
+
+    /* ===== 01：12月全球热点榜 ===== */
+    .hot-scroll-viewport {
+      flex: 1; min-height: 0; overflow: hidden;
+      mask-image: linear-gradient(180deg, transparent 0%, #000 4%, #000 94%, transparent 100%);
+    }
+    .hot-scroll-track { display: flex; flex-direction: column; gap: 9px; animation: verticalScrollHot 42s linear infinite; }
+    .hot-scroll-track:hover { animation-play-state: paused; }
+    .hot-item {
+      display: grid; grid-template-columns: 38px 1fr 136px; align-items: center; gap: 12px;
+      padding: 10px 14px; background: var(--bg-card);
+      border: 1px solid rgba(148, 163, 184, 0.14); border-radius: 9px;
+    }
+    .hot-rank {
+      width: 34px; height: 34px; border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 900; font-size: 16px; background: rgba(148, 163, 184, 0.14); color: #e2e8f0;
+    }
+    .hot-rank.top1 { background: linear-gradient(135deg, #f59e0b, #ef4444); color: #fff; }
+    .hot-rank.top2 { background: linear-gradient(135deg, #00f0ff, #3b82f6); color: #04121f; }
+    .hot-rank.top3 { background: linear-gradient(135deg, #a855f7, #ec4899); color: #fff; }
+    .hot-main { min-width: 0; }
+    .hot-headline {
+      font-size: 16px; font-weight: 600; color: #f8fafc;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-bottom: 4px;
+    }
+    .hot-meta { display: flex; align-items: center; gap: 12px; font-size: 13px; color: var(--text-muted); }
+    .hot-tag { color: var(--neon-cyan); font-weight: 700; }
+    .hot-heat-box { display: flex; flex-direction: column; align-items: flex-end; gap: 5px; }
+    .hot-score { font-size: 13.5px; font-weight: 700; color: #fcd34d; font-variant-numeric: tabular-nums; }
+    .heat-bar-bg { width: 124px; height: 6px; border-radius: 999px; background: rgba(255, 255, 255, 0.1); overflow: hidden; }
+    .heat-bar-fill {
+      height: 100%; border-radius: 999px;
+      background: linear-gradient(90deg, var(--neon-cyan), var(--neon-purple), var(--neon-pink));
+      background-size: 200% 100%; animation: barShimmer 2.6s linear infinite;
+    }
+
+    /* ===== 02：投融资数据脉冲 ===== */
+    .kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 10px; flex-shrink: 0; }
+    .kpi-card { background: var(--bg-card); border: 1px solid rgba(0, 240, 255, 0.2); border-radius: 9px; padding: 10px 12px; }
+    .kpi-label { font-size: 12.5px; color: var(--text-secondary); margin-bottom: 4px; }
+    .kpi-val {
+      font-size: 31px; font-weight: 900; font-variant-numeric: tabular-nums;
+      background: linear-gradient(90deg, #ffffff, var(--neon-cyan));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent; line-height: 1.1;
+    }
+    .kpi-val.purple { background: linear-gradient(90deg, #ffffff, #d8b4fe); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .kpi-val.amber { background: linear-gradient(90deg, #ffffff, #fcd34d); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .kpi-sub { font-size: 12px; color: var(--text-muted); margin-top: 4px; }
+
+    .data-split { flex: 1; min-height: 0; display: grid; grid-template-columns: 1.05fr 1fr; gap: 12px; }
+    .sub-box {
+      background: rgba(9, 14, 26, 0.78); border: 1px solid rgba(148, 163, 184, 0.14);
+      border-radius: 9px; padding: 10px 14px; display: flex; flex-direction: column; min-height: 0; overflow: hidden;
+    }
+    .sub-box-title { font-size: 14px; font-weight: 700; color: #f1f5f9; display: flex; justify-content: space-between; margin-bottom: 10px; flex-shrink: 0; }
+    .city-bars-list { flex: 1; display: flex; flex-direction: column; justify-content: space-around; }
+    .bar-row { display: grid; grid-template-columns: 124px 1fr 74px; align-items: center; gap: 10px; font-size: 14px; }
+    .bar-name { color: #e2e8f0; font-weight: 600; white-space: nowrap; }
+    .bar-track { height: 10px; background: rgba(255, 255, 255, 0.08); border-radius: 999px; overflow: hidden; }
+    .bar-fill {
+      height: 100%; border-radius: 999px;
+      background: linear-gradient(90deg, #00f0ff, #3b82f6, #a855f7);
+      background-size: 200% 100%; animation: barShimmer 3s linear infinite;
+    }
+    .bar-num { text-align: right; font-weight: 700; color: var(--neon-cyan); font-variant-numeric: tabular-nums; }
+
+    .deal-ticker-wrap { flex: 1; min-height: 0; overflow: hidden; mask-image: linear-gradient(180deg, transparent, #000 8%, #000 92%, transparent); }
+    .deal-ticker-track { display: flex; flex-direction: column; gap: 7px; animation: verticalScrollDeals 26s linear infinite; }
+    .deal-row {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 8px 10px; border-radius: 7px; background: rgba(255, 255, 255, 0.04); border-left: 3px solid var(--neon-purple);
+    }
+    .deal-co { font-weight: 700; font-size: 14px; color: #f8fafc; }
+    .deal-round { color: var(--text-muted); font-size: 12px; }
+    .deal-amt { font-weight: 800; font-size: 15px; color: #fcd34d; font-variant-numeric: tabular-nums; }
+
+    /* ===== 03：冰丝带 · 各国选手手记墙 ===== */
+    .venue-banner {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      padding: 7px 12px; margin-bottom: 8px;
+      background: linear-gradient(90deg, rgba(0, 240, 255, 0.1), rgba(168, 85, 247, 0.1));
+      border: 1px solid rgba(0, 240, 255, 0.25); border-radius: 8px; flex-shrink: 0;
+    }
+    .venue-banner-left { font-size: 13px; color: #e2e8f0; font-weight: 600; }
+    .venue-banner-left strong { color: var(--neon-cyan); }
+    .country-pills { display: flex; gap: 6px; flex-wrap: nowrap; }
+    .c-pill {
+      font-size: 12px; padding: 2px 8px; border-radius: 999px;
+      background: rgba(255, 255, 255, 0.07); border: 1px solid rgba(255, 255, 255, 0.16); color: #f1f5f9;
+    }
+
+    .notes-viewport {
+      flex: 1; min-height: 0; overflow: hidden;
+      mask-image: linear-gradient(180deg, transparent 0%, #000 5%, #000 94%, transparent 100%);
+    }
+    .notes-track { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; animation: verticalScrollNotes 46s linear infinite; }
+    .notes-track:hover { animation-play-state: paused; }
+    .screen-canvas.ratio-9x88 .notes-track { grid-template-columns: 1fr 1fr 1fr; }
+
+    .note-card {
+      background: var(--bg-card); border: 1px solid rgba(148, 163, 184, 0.18);
+      border-radius: 9px; padding: 11px 13px;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 6px;
+    }
+    .note-card.highlight { border-color: var(--neon-cyan); box-shadow: 0 0 16px rgba(0, 240, 255, 0.14); }
+    .note-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .note-country {
+      font-size: 12.5px; font-weight: 700; padding: 2px 9px; border-radius: 999px;
+      background: rgba(0, 240, 255, 0.14); border: 1px solid rgba(0, 240, 255, 0.36); color: var(--neon-cyan);
+    }
+    .note-country.mx { background: rgba(16, 185, 129, 0.16); border-color: rgba(16, 185, 129, 0.45); color: #6ee7b7; }
+    .note-country.cu { background: rgba(239, 68, 68, 0.16); border-color: rgba(239, 68, 68, 0.45); color: #fca5a5; }
+    .note-country.kr { background: rgba(236, 72, 153, 0.16); border-color: rgba(236, 72, 153, 0.45); color: #f9a8d4; }
+    .note-country.cn { background: rgba(245, 158, 11, 0.16); border-color: rgba(245, 158, 11, 0.45); color: #fcd34d; }
+    .note-country.uk { background: rgba(59, 130, 246, 0.18); border-color: rgba(59, 130, 246, 0.5); color: #93c5fd; }
+    .note-country.intl { background: rgba(168, 85, 247, 0.18); border-color: rgba(168, 85, 247, 0.5); color: #d8b4fe; }
+    .note-author { font-size: 12px; color: var(--text-muted); font-weight: 600; }
+    .note-quote { font-size: 14px; line-height: 1.45; color: #f8fafc; font-style: italic; }
+    .note-trans {
+      font-size: 13px; line-height: 1.4; color: #cbd5e1;
+      border-top: 1px dashed rgba(148, 163, 184, 0.22); padding-top: 5px;
+    }
+
+    /* ===== 04：全球7国联络与投融资热点地图 ===== */
+    .map-layout { flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 295px; gap: 12px; }
+    .screen-canvas.ratio-9x88 .map-layout { grid-template-columns: 1fr 370px; }
+
+    .map-stage {
+      position: relative;
+      background: radial-gradient(circle at 58% 46%, rgba(0, 240, 255, 0.08), rgba(5, 8, 18, 0.94) 74%);
+      border: 1px solid rgba(0, 240, 255, 0.22); border-radius: 10px; overflow: hidden; min-height: 0;
+    }
+    .map-svg { width: 100%; height: 100%; display: block; }
+    .map-overlay-badge {
+      position: absolute; left: 10px; right: 10px; bottom: 8px;
+      background: rgba(6, 11, 24, 0.9); border: 1px solid rgba(0, 240, 255, 0.38);
+      border-radius: 8px; padding: 6px 12px; font-size: 13px; color: #f1f5f9;
+      display: flex; align-items: center; gap: 8px;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis; backdrop-filter: blur(8px);
+    }
+    .map-overlay-badge strong { color: var(--neon-cyan); flex-shrink: 0; }
+
+    .china-panel {
+      display: flex; flex-direction: column; justify-content: space-between; gap: 6px;
+      background: rgba(9, 14, 26, 0.8); border: 1px solid rgba(148, 163, 184, 0.16);
+      border-radius: 10px; padding: 10px 12px; min-height: 0; overflow: hidden;
+    }
+    .china-title { font-size: 14px; font-weight: 700; color: #fff; display: flex; justify-content: space-between; align-items: center; flex-shrink: 0; }
+    .china-city {
+      background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(148, 163, 184, 0.14);
+      border-radius: 8px; padding: 7px 10px; transition: all 0.3s ease;
+    }
+    .china-city.active { border-color: var(--neon-cyan); background: rgba(0, 240, 255, 0.1); box-shadow: 0 0 14px rgba(0, 240, 255, 0.14); }
+    .city-top { display: flex; justify-content: space-between; align-items: center; font-size: 13.5px; font-weight: 700; color: #f8fafc; margin-bottom: 2px; }
+    .city-metric { color: #fcd34d; font-variant-numeric: tabular-nums; font-size: 13px; }
+    .city-desc { font-size: 12px; color: var(--text-secondary); line-height: 1.35; }
+
+    /* ===== 底栏 ===== */
+    .bottom-bar {
+      position: relative; z-index: 2;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 22px; background: rgba(6, 10, 20, 0.95);
+      border-top: 1px solid var(--border-subtle); font-size: 12px; color: var(--text-muted);
+    }
+    .sources-line span { color: #cbd5e1; margin-right: 14px; }
+
+    @keyframes pulseDot { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.45; transform: scale(1.35); } }
+    @keyframes marqueeLeft { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+    @keyframes verticalScrollHot { 0% { transform: translateY(0); } 100% { transform: translateY(-50%); } }
+    @keyframes verticalScrollDeals { 0% { transform: translateY(0); } 100% { transform: translateY(-50%); } }
+    @keyframes verticalScrollNotes { 0% { transform: translateY(0); } 100% { transform: translateY(-50%); } }
+    @keyframes barShimmer { 0% { background-position: 0% 50%; } 100% { background-position: 200% 50%; } }
+    @keyframes radarSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    .radar-sweep { animation: radarSpin 6s linear infinite; }
+  </style>
+</head>
+<body>
+
+  <!-- 右上角可折叠悬浮控制球 -->
+  <div class="floating-dock idle" id="floatingDock">
+    <button class="fab-toggle" id="fabToggle" title="展开/收起控制面板" onclick="toggleDock()">⚙</button>
+    <div class="dock-panel">
+      <div>
+        <div class="dock-section-title">屏幕比例</div>
+        <div class="dock-btn-group">
+          <button class="ctrl-btn active" id="btn16x9" onclick="setRatio('16x9')">16:9 标准屏</button>
+          <button class="ctrl-btn" id="btn9x88" onclick="setRatio('9x88')">9:88 超长屏</button>
+        </div>
+      </div>
+
+      <div>
+        <div class="dock-section-title">显示缩放</div>
+        <div class="dock-btn-group">
+          <button class="ctrl-btn active" id="btnFit" onclick="setScaleMode('fit')">自适应全屏</button>
+          <button class="ctrl-btn" id="btnNative" onclick="setScaleMode('native')">原生 1:1</button>
+          <button class="ctrl-btn full" id="btnCruise" onclick="toggleCruise()" style="display:none;">横屏巡航：关</button>
+        </div>
+      </div>
+
+      <div class="dock-btn-group">
+        <button class="ctrl-btn" onclick="toggleDock()">收起面板</button>
+        <button class="ctrl-btn danger" onclick="hideDockCompletely()">隐藏悬浮钮</button>
+      </div>
+      <div class="dock-tip">双击画面任意处可隐藏 / 唤出控制</div>
+    </div>
+  </div>
+
+  <div class="viewport" id="viewport">
+    <div class="stage-wrapper" id="stageWrapper">
+      <div class="screen-canvas" id="screenCanvas">
+        <div class="bg-grid"></div>
+        <div class="ambient-glow"></div>
+
+        <!-- 顶栏 -->
+        <header class="top-bar">
+          <div class="brand-cluster">
+            <span class="brand-pulse"></span>
+            <span class="brand-title">GLOBAL EMBODIED AI PULSE · 冰丝带具身智能创新工坊</span>
+            <span class="brand-sub">IREA BEIJING · 2026.12</span>
+          </div>
+
+          <div class="top-marquee-wrap">
+            <div class="top-marquee-track"></div>
+          </div>
+
+          <div class="clock-cluster">
+            <span>BEIJING</span>
+            <span class="clock-time" id="liveClock">2026-12-09 13:12:23</span>
+          </div>
+        </header>
+
+        <!-- 主体四模块 -->
+        <main class="main-grid">
+
+          <!-- 01：12月全球热点榜 -->
+          <section class="module-panel">
+            <div class="module-header">
+              <div class="module-title-group">
+                <span class="module-num">01</span>
+                <span class="module-title">全球具身智能 12 月热点榜</span>
+                <span class="module-en">AIHOT LIVE · DEC 2026</span>
+              </div>
+              <span class="module-badge">● 实时滚动</span>
+            </div>
+            <div class="hot-scroll-viewport">
+              <div class="hot-scroll-track" id="hotTrack"></div>
+            </div>
+          </section>
+
+          <!-- 02：投融资数据脉冲 -->
+          <section class="module-panel">
+            <div class="module-header">
+              <div class="module-title-group">
+                <span class="module-num">02</span>
+                <span class="module-title">投融资数据脉冲 · 2026 全景</span>
+                <span class="module-en">CAPITAL TELEMETRY</span>
+              </div>
+              <span class="module-badge">▲ 滚动计量</span>
+            </div>
+
+            <div class="kpi-grid"></div>
+
+            <div class="data-split">
+              <div class="sub-box">
+                <div class="sub-box-title">
+                  <span>中国核心城市分布 (IT桔子 H1)</span>
+                  <span style="color:#00f0ff;">金额 / 占比</span>
+                </div>
+                <div class="city-bars-list">
+                  <div class="bar-row">
+                    <span class="bar-name">北京 (100起)</span>
+                    <div class="bar-track"><div class="bar-fill" style="width:92%;"></div></div>
+                    <span class="bar-num">¥355亿</span>
+                  </div>
+                  <div class="bar-row">
+                    <span class="bar-name">深圳 (61起)</span>
+                    <div class="bar-track"><div class="bar-fill" style="width:66%;"></div></div>
+                    <span class="bar-num">¥238亿</span>
+                  </div>
+                  <div class="bar-row">
+                    <span class="bar-name">杭州 (34起)</span>
+                    <div class="bar-track"><div class="bar-fill" style="width:36%;"></div></div>
+                    <span class="bar-num">¥92亿</span>
+                  </div>
+                  <div class="bar-row">
+                    <span class="bar-name">上海 / 长三角</span>
+                    <div class="bar-track"><div class="bar-fill" style="width:48%;"></div></div>
+                    <span class="bar-num">核心集聚</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="sub-box">
+                <div class="sub-box-title">
+                  <span>2026 代表性大额融资追踪</span>
+                  <span style="color:#fcd34d;">ROLLING DEALS</span>
+                </div>
+                <div class="deal-ticker-wrap">
+                  <div class="deal-ticker-track" id="dealTrack"></div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- 03：冰丝带 · 各国选手手记墙 -->
+          <section class="module-panel">
+            <div class="module-header">
+              <div class="module-title-group">
+                <span class="module-num">03</span>
+                <span class="module-title">冰丝带 · 各国选手手记墙</span>
+                <span class="module-en">VOICES AT ICE RIBBON</span>
+              </div>
+              <span class="module-badge">✎ 10条真实手写寄语滚动</span>
+            </div>
+
+            <div class="venue-banner">
+              <div class="venue-banner-left">
+                <strong>冰丝带 IREA (2,000㎡)</strong> · 世界人形机器人运动会 <strong>16国 666队 2,056台</strong> 选手交流窗口
+              </div>
+              <div class="country-pills">
+                <span class="c-pill">🇬🇧 英国</span>
+                <span class="c-pill">🇲🇽 墨西哥</span>
+                <span class="c-pill">🇨🇺 古巴</span>
+                <span class="c-pill">🇰🇷 韩国</span>
+                <span class="c-pill">🇦🇪 阿联酋</span>
+                <span class="c-pill">🇨🇳 中国</span>
+              </div>
+            </div>
+
+            <div class="notes-viewport">
+              <div class="notes-track" id="notesTrack"></div>
+            </div>
+          </section>
+
+          <!-- 04：全球7国联络与投融资热点地图 -->
+          <section class="module-panel">
+            <div class="module-header">
+              <div class="module-title-group">
+                <span class="module-num">04</span>
+                <span class="module-title">全球联络国别与投融资热点地图</span>
+                <span class="module-en">7 LIAISON COUNTRIES &amp; CHINA HOTSPOTS</span>
+              </div>
+              <span class="module-badge">◈ 7国光粒连线中</span>
+            </div>
+
+            <div class="map-layout">
+              <div class="map-stage">
+                <svg class="map-svg" viewBox="0 0 820 400" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <radialGradient id="nodeGlow" cx="50%" cy="50%" r="50%">
+                      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.95"/>
+                      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0"/>
+                    </radialGradient>
+                    <linearGradient id="radarGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.34"/>
+                      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0"/>
+                    </linearGradient>
+                  </defs>
+
+                  <g stroke="rgba(148,163,184,0.12)" stroke-width="1" stroke-dasharray="3 5">
+                    <line x1="0" y1="100" x2="820" y2="100"/>
+                    <line x1="0" y1="200" x2="820" y2="200"/>
+                    <line x1="0" y1="300" x2="820" y2="300"/>
+                    <line x1="205" y1="0" x2="205" y2="400"/>
+                    <line x1="410" y1="0" x2="410" y2="400"/>
+                    <line x1="615" y1="0" x2="615" y2="400"/>
+                  </g>
+
+                  <g fill="rgba(30,41,59,0.56)" stroke="rgba(0,240,255,0.24)" stroke-width="1">
+                    <path d="M90,75 L230,65 L255,120 L210,165 L175,205 L145,195 L120,145 L80,115 Z"/>
+                    <path d="M210,192 L248,196 L242,208 L208,204 Z"/>
+                    <path d="M210,225 L295,235 L318,285 L270,365 L228,355 L200,285 Z"/>
+                    <path d="M375,85 L445,78 L465,128 L420,145 L380,132 Z"/>
+                    <path d="M356,96 L370,96 L372,114 L356,114 Z"/>
+                    <path d="M385,155 L465,152 L495,215 L455,325 L405,305 L380,220 Z"/>
+                    <path d="M475,150 L520,152 L525,182 L485,185 Z"/>
+                    <path d="M475,78 L665,70 L705,125 L645,190 L565,205 L515,170 L470,130 Z"/>
+                    <path d="M674,132 L687,132 L687,154 L674,154 Z"/>
+                    <path d="M712,116 L732,113 L728,158 L708,156 Z"/>
+                    <path d="M655,268 L745,265 L755,328 L675,335 Z"/>
+                  </g>
+
+                  <circle cx="622" cy="138" r="32" fill="none" stroke="rgba(0,240,255,0.3)" stroke-width="1"/>
+                  <circle cx="622" cy="138" r="64" fill="none" stroke="rgba(168,85,247,0.22)" stroke-width="1" stroke-dasharray="4 4"/>
+                  <path class="radar-sweep" d="M622,138 L702,98 A90,90 0 0,1 702,178 Z" fill="url(#radarGrad)" opacity="0.55" style="transform-origin:622px 138px;"/>
+
+                  <g fill="none" stroke="rgba(0,240,255,0.38)" stroke-width="1.5" stroke-dasharray="4 4">
+                    <path id="arc-uk" d="M622,138 Q490,45 364,105"/>
+                    <path id="arc-de" d="M622,138 Q520,62 425,112"/>
+                    <path id="arc-jp" d="M622,138 Q675,115 720,136"/>
+                    <path id="arc-kr" d="M622,138 Q655,126 680,142"/>
+                    <path id="arc-mx" d="M622,138 Q395,38 178,195"/>
+                    <path id="arc-cu" d="M622,138 Q430,52 228,198"/>
+                    <path id="arc-br" d="M622,138 Q460,120 278,278"/>
+                    <path id="arc-ae" d="M622,138 Q560,130 502,168"/>
+                  </g>
+
+                  <circle r="3.6" fill="#00f0ff"><animateMotion dur="3.4s" repeatCount="indefinite"><mpath href="#arc-uk"/></animateMotion></circle>
+                  <circle r="3.6" fill="#a855f7"><animateMotion dur="3.8s" repeatCount="indefinite"><mpath href="#arc-de"/></animateMotion></circle>
+                  <circle r="3.4" fill="#38bdf8"><animateMotion dur="2.3s" repeatCount="indefinite"><mpath href="#arc-jp"/></animateMotion></circle>
+                  <circle r="3.4" fill="#ec4899"><animateMotion dur="2.0s" repeatCount="indefinite"><mpath href="#arc-kr"/></animateMotion></circle>
+                  <circle r="3.6" fill="#10b981"><animateMotion dur="4.5s" repeatCount="indefinite"><mpath href="#arc-mx"/></animateMotion></circle>
+                  <circle r="3.6" fill="#f87171"><animateMotion dur="4.8s" repeatCount="indefinite"><mpath href="#arc-cu"/></animateMotion></circle>
+                  <circle r="3.8" fill="#22c55e"><animateMotion dur="5.2s" repeatCount="indefinite"><mpath href="#arc-br"/></animateMotion></circle>
+                  <circle r="3.2" fill="#f59e0b"><animateMotion dur="3.0s" repeatCount="indefinite"><mpath href="#arc-ae"/></animateMotion></circle>
+
+                  <g font-size="12" fill="#f8fafc" font-weight="700">
+                    <circle cx="622" cy="138" r="10" fill="url(#nodeGlow)"/>
+                    <circle cx="622" cy="138" r="5" fill="#00f0ff"/>
+                    <text x="580" y="122" fill="#00f0ff" font-weight="800">北京 · 冰丝带 IREA</text>
+
+                    <circle cx="680" cy="142" r="4" fill="#ec4899"/>
+                    <text x="668" y="166">韩国</text>
+
+                    <circle cx="720" cy="136" r="4" fill="#38bdf8"/>
+                    <text x="734" y="138">日本 $43M</text>
+
+                    <circle cx="364" cy="105" r="4.5" fill="#3b82f6"/>
+                    <text x="314" y="92">英国 €133M</text>
+
+                    <circle cx="425" cy="112" r="5" fill="#a855f7"/>
+                    <text x="415" y="96">德国 $1.9B+</text>
+
+                    <circle cx="502" cy="168" r="4" fill="#f59e0b"/>
+                    <text x="492" y="188">阿联酋</text>
+
+                    <circle cx="178" cy="195" r="4.5" fill="#10b981"/>
+                    <text x="108" y="186">墨西哥</text>
+
+                    <circle cx="228" cy="198" r="4.5" fill="#f87171"/>
+                    <text x="238" y="200">古巴</text>
+
+                    <circle cx="278" cy="278" r="4.8" fill="#22c55e"/>
+                    <text x="288" y="282">巴西</text>
+                  </g>
+                </svg>
+
+                <div class="map-overlay-badge">
+                  <span>● 联络焦点：</span>
+                  <strong id="focusRegionName">北京 · 冰丝带 IREA</strong>
+                  <span id="focusRegionDesc">H1 北京市融资 ¥355亿（100起），联络 7 国研发与赛事生态</span>
+                </div>
+              </div>
+
+              <div class="china-panel">
+                <div class="china-title">
+                  <span>中国投融资热点城市</span>
+                  <span style="font-size:12px; color:#00f0ff;">H1 · ¥935亿</span>
+                </div>
+                <div class="china-city active">
+                  <div class="city-top"><span>01 北京</span><span class="city-metric">100起 · ¥355亿</span></div>
+                  <div class="city-desc">银河通用、它石智航、冰丝带IREA</div>
+                </div>
+                <div class="china-city">
+                  <div class="city-top"><span>02 深圳</span><span class="city-metric">61起 · ¥238亿</span></div>
+                  <div class="city-desc">五一视界12月发布数采硬件与平台</div>
+                </div>
+                <div class="china-city">
+                  <div class="city-top"><span>03 杭州</span><span class="city-metric">34起 · ¥92亿</span></div>
+                  <div class="city-desc">宇树(¥2,285亿) 携手奕境汽车共研</div>
+                </div>
+                <div class="china-city">
+                  <div class="city-top"><span>04 上海</span><span class="city-metric">长三角核心</span></div>
+                  <div class="city-desc">智元机器人12月获数十亿元融资</div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+        </main>
+
+        <!-- 底栏 -->
+        <footer class="bottom-bar">
+          <div class="sources-line">
+            <span>投融资信源：HumanoidMegaHub (2026.12)</span>
+            <span>Dealroom Robotics (2026.11)</span>
+            <span>IT桔子 / 凤凰网财经 (2026 H1)</span>
+            <span>东方财富 / 创投通 (2026.12)</span>
+            <span>中国经营报 · 中国经济网 (2026.12.08)</span>
+          </div>
+          <div>联络国别：韩国 · 日本 · 德国 · 英国 · 墨西哥 · 古巴 · 巴西</div>
+        </footer>
+      </div>
+    </div>
+  </div>
+
+  <script>
     const FALLBACK_DATA = {
       updatedAt: "2026-12-09 (本地兜底)",
       marquee: [
@@ -61,7 +800,6 @@
     let focusRegions = FALLBACK_DATA.focusRegions;
 
     function renderAll(data) {
-      // 1. 跑马灯
       const marqueeEl = document.querySelector(".top-marquee-track");
       if (marqueeEl && Array.isArray(data.marquee)) {
         const mHtml = data.marquee.map(m =>
@@ -70,7 +808,6 @@
         marqueeEl.innerHTML = mHtml + mHtml;
       }
 
-      // 2. KPI 卡片
       const kpiGrid = document.querySelector(".kpi-grid");
       if (kpiGrid && Array.isArray(data.kpis)) {
         kpiGrid.innerHTML = data.kpis.map(k => `
@@ -83,7 +820,6 @@
         animateCounters();
       }
 
-      // 3. 热点榜
       const hotTrack = document.getElementById("hotTrack");
       if (hotTrack && Array.isArray(data.hotNews)) {
         const hotHtml = data.hotNews.map(item => {
@@ -105,7 +841,6 @@
         hotTrack.innerHTML = hotHtml + hotHtml;
       }
 
-      // 4. 融资列表
       const dealTrack = document.getElementById("dealTrack");
       if (dealTrack && Array.isArray(data.deals)) {
         const dealHtml = data.deals.map(d => `
@@ -117,7 +852,6 @@
         dealTrack.innerHTML = dealHtml + dealHtml;
       }
 
-      // 5. 冰丝带留言墙
       const notesTrack = document.getElementById("notesTrack");
       if (notesTrack && Array.isArray(data.guestNotes)) {
         const notesHtml = data.guestNotes.map((n, idx) => `
@@ -130,7 +864,6 @@
         notesTrack.innerHTML = notesHtml + notesHtml;
       }
 
-      // 6. 地图焦点轮播
       if (Array.isArray(data.focusRegions) && data.focusRegions.length > 0) {
         focusRegions = data.focusRegions;
       }
@@ -143,7 +876,7 @@
         const json = await res.json();
         renderAll(json);
       } catch (err) {
-        console.info("使用内置兜底数据（本地预览或离线状态）：", err.message);
+        console.info("使用内置兜底数据：", err.message);
       }
     }
 
@@ -167,7 +900,6 @@
       });
     }
 
-    // 先渲染兜底数据，再拉取最新 data.json，之后每 30 分钟自动同步一次
     renderAll(FALLBACK_DATA);
     loadRemoteData();
     setInterval(loadRemoteData, 30 * 60 * 1000);
@@ -272,3 +1004,5 @@
     resetIdle();
     fitStage();
   </script>
+</body>
+</html>

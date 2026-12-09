@@ -1,0 +1,8 @@
+# Plain static site (no framework, no package manager, no dependencies).
+# The source files keep their exported names, so the build step copies them
+# into a publish folder under the names the page expects:
+#   - the dashboard page is served as index.html
+#   - the page fetches ./data.json at runtime
+[build]
+  command = "rm -rf dist && mkdir -p dist && cp gemini-code-1796792031630.html dist/index.html && cp gemini-code-1796792013797.json dist/data.json"
+  publish = "dist"

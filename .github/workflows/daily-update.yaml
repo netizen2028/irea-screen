@@ -2,8 +2,10 @@ name: Daily Embodied AI Screen Update
 
 on:
   schedule:
-    - cron: "0 0 * * *" # UTC 00:00 = 北京时间每天 08:00
-  workflow_dispatch:    # 支持在 GitHub Actions 页面手动点一次立即测试
+    - cron: "17 23 * * *" # 北京时间每天 07:17
+    - cron: "23 0 * * *"  # 北京时间每天 10:23
+    - cron: "41 1 * * *"  # 北京时间每天 20:41
+  workflow_dispatch:
 
 permissions:
   contents: write

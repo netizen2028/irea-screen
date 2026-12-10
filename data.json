@@ -1,58 +1,292 @@
 {
-  "updatedAt": "2026-12-10 09:40 (UTC+8)",
+  "updatedAt": "2026-12-10 10:01 (UTC+8)",
   "marquee": [
-    { "pill": "12.10快讯", "cls": "cyan", "text": "Anthropic 招聘曝光布局人形机器人赛道，AI 大模型巨头加速切入具身智能（东方财富）" },
-    { "pill": "今日融资", "cls": "", "text": "World Mechanics 获 $3,000万 Pre-Seed 融资（a16z领投，丰田/三星风投跟投），攻关物理AI可解释性" },
-    { "pill": "12.09重磅", "cls": "amber", "text": "松下（Panasonic）战略投资美国工业人形机器人公司 Noble Machines，新一代 Moby 开放预订" },
-    { "pill": "国内量产", "cls": "cyan", "text": "上纬新材消费级具身智能机器人批量下线；智元机器人12月完成数十亿元新一轮融资" },
-    { "pill": "国际联络", "cls": "", "text": "冰丝带 IREA 联络韩国、日本、德国、英国、墨西哥、古巴、巴西等全球研发与赛事伙伴" }
+    {
+      "pill": "今日热点",
+      "cls": "cyan",
+      "text": "ARLOG turns AutoStore ports into 24/7 automated picking stations（The Robot Report）"
+    },
+    {
+      "pill": "最新动态",
+      "cls": "",
+      "text": "World Mechanics launches with $30 million to peer inside the AI that powers robots（TechCrunch Robotics）"
+    },
+    {
+      "pill": "全球追踪",
+      "cls": "amber",
+      "text": "Inside Neuralink’s brain-controlled robot arm（The Robot Report）"
+    },
+    {
+      "pill": "国内量产",
+      "cls": "cyan",
+      "text": "上纬新材消费级具身智能机器人批量下线；智元机器人12月完成数十亿元新一轮融资"
+    },
+    {
+      "pill": "国际联络",
+      "cls": "",
+      "text": "冰丝带 IREA 联络韩国、日本、德国、英国、墨西哥、古巴、巴西等全球研发与赛事伙伴"
+    }
   ],
   "kpis": [
-    { "label": "2026 YTD 全球融资", "count": 32.9, "prefix": "$", "suffix": "B", "decimals": 1, "sub": "470轮 · Q4 $4.5B", "cls": "" },
-    { "label": "Dealroom 人形 VC", "count: ": 11.9, "count": 11.9, "prefix": "$", "suffix": "B", "decimals": 1, "sub": "中国 60% · 美国 12%", "cls": "purple" },
-    { "label": "中国 H1 具身融资", "count": 935, "prefix": "¥", "suffix": "亿", "decimals": 0, "sub": "322起 · 京粤沪 79%", "cls": "amber" },
-    { "label": "宇树科创板市值", "count": 2285, "prefix": "¥", "suffix": "亿", "decimals": 0, "sub": "H1 出货中国 97%+", "cls": "" }
+    {
+      "label": "2026 YTD 全球融资",
+      "count": 32.9,
+      "prefix": "$",
+      "suffix": "B",
+      "decimals": 1,
+      "sub": "470轮 · Q4 $4.5B",
+      "cls": ""
+    },
+    {
+      "label": "Dealroom 人形 VC",
+      "count: ": 11.9,
+      "count": 11.9,
+      "prefix": "$",
+      "suffix": "B",
+      "decimals": 1,
+      "sub": "中国 60% · 美国 12%",
+      "cls": "purple"
+    },
+    {
+      "label": "中国 H1 具身融资",
+      "count": 935,
+      "prefix": "¥",
+      "suffix": "亿",
+      "decimals": 0,
+      "sub": "322起 · 京粤沪 79%",
+      "cls": "amber"
+    },
+    {
+      "label": "宇树科创板市值",
+      "count": 2285,
+      "prefix": "¥",
+      "suffix": "亿",
+      "decimals": 0,
+      "sub": "H1 出货中国 97%+",
+      "cls": ""
+    }
   ],
   "hotNews": [
-    { "rank": 1, "title": "Anthropic 招聘启事曝光正研究人形机器人，AI巨头加速切入具身赛道", "tag": "今日热点", "source": "东方财富网", "date": "2026.12.10", "heat": 99 },
-    { "rank": 2, "title": "物理AI研究机构 World Mechanics 获 $3,000万 Pre-Seed 融资（a16z领投）", "tag": "今日融资", "source": "PR Newswire", "date": "2026.12.10", "heat": 97 },
-    { "rank": 3, "title": "松下战略投资美国工业人形机器人 Noble Machines，Moby 开启预订（$7.5万）", "tag": "产业投资", "source": "Panasonic / Forbes", "date": "2026.12.09", "heat": 95 },
-    { "rank": 4, "title": "上纬新材消费级具身智能机器人批量下线，机器人板块盘中逆势走强", "tag": "量产落地", "source": "凤凰网财经", "date": "2026.12.09", "heat": 93 },
-    { "rank": 5, "title": "12月首周全球具身与物理AI单周融资超 $10亿，Rhoda 获 $4.5亿 A轮", "tag": "全球融资", "source": "HumanoidMegaHub", "date": "2026.12.08", "heat": 91 },
-    { "rank": 6, "title": "智元机器人完成新一轮数十亿元融资，刷新12月国内一级市场单笔纪录", "tag": "国内重磅", "source": "东方财富·创投通", "date": "2026.12.06", "heat": 89 },
-    { "rank": 7, "title": "它石智航 A系列工业具身机器人入驻安波福产线，年底冲刺百台部署", "tag": "工业落地", "source": "中国经营报", "date": "2026.12.08", "heat": 87 },
-    { "rank": 8, "title": "Dyna Robotics 传洽谈 $3亿新轮融资，投后估值或达 $30亿（DCVC领投）", "tag": "资本动向", "source": "HumanoidMegaHub", "date": "2026.12.08", "heat": 85 },
-    { "rank": 9, "title": "五一视界在深圳发布全系具身智能数采硬件（4款头戴）与云边端平台", "tag": "数据基建", "source": "中国经济网", "date": "2026.12.08", "heat": 83 },
-    { "rank": 10, "title": "宇树科技与奕境汽车达成战略合作，共研“车机一体化”具身产品", "tag": "跨界协同", "source": "每日经济新闻", "date": "2026.12.01", "heat": 81 }
+    {
+      "rank": 1,
+      "title": "ARLOG turns AutoStore ports into 24/7 automated picking stations",
+      "tag": "国际产业",
+      "source": "The Robot Report",
+      "date": "2026.12.10",
+      "heat": 98
+    },
+    {
+      "rank": 2,
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "tag": "海外创投",
+      "source": "TechCrunch Robotics",
+      "date": "2026.12.10",
+      "heat": 96
+    },
+    {
+      "rank": 3,
+      "title": "Inside Neuralink’s brain-controlled robot arm",
+      "tag": "国际产业",
+      "source": "The Robot Report",
+      "date": "2026.12.10",
+      "heat": 94
+    },
+    {
+      "rank": 4,
+      "title": "World Mechanics Raises $30 Million Pre-Seed Funding Led By Andreessen Horowitz To Advance Physical AI Interpretability",
+      "tag": "全球前沿",
+      "source": "Pulse 2.0",
+      "date": "2026.12.10",
+      "heat": 92
+    },
+    {
+      "rank": 5,
+      "title": "只想低调招兵买马？Anthropic紧急撤回人形机器人相关招聘启事",
+      "tag": "行业动态",
+      "source": "财联社",
+      "date": "2026.12.10",
+      "heat": 90
+    },
+    {
+      "rank": 6,
+      "title": "A surgeon’s take on J&J’s Monarch robot for kidney stones",
+      "tag": "国际产业",
+      "source": "The Robot Report",
+      "date": "2026.12.09",
+      "heat": 88
+    },
+    {
+      "rank": 7,
+      "title": "银河通用董事长：人形机器人万台交付拐点将至，行业还是缺一个“大脑”",
+      "tag": "行业动态",
+      "source": "ThePaper.cn",
+      "date": "2026.12.09",
+      "heat": 86
+    },
+    {
+      "rank": 8,
+      "title": "中国首度展示人形机器人士兵",
+      "tag": "行业动态",
+      "source": "BBC",
+      "date": "2026.12.09",
+      "heat": 84
+    },
+    {
+      "rank": 9,
+      "title": "155项供给、40项需求，成都发布具身智能和量子科技领域供需机会清单",
+      "tag": "行业动态",
+      "source": "四川新闻",
+      "date": "2026.12.09",
+      "heat": 82
+    },
+    {
+      "rank": 10,
+      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+      "tag": "海外创投",
+      "source": "TechCrunch Robotics",
+      "date": "2026.12.09",
+      "heat": 80
+    }
   ],
   "deals": [
-    { "co": "World Mechanics", "round": "2026.12.10 Pre-Seed · a16z领投", "amt": "$30M" },
-    { "co": "Rhoda", "round": "2026.12 Series A", "amt": "$450M" },
-    { "co": "智元机器人 AgiBot", "round": "2026.12 新轮融资", "amt": "数十亿元" },
-    { "co": "Noble Machines (美国)", "round": "2026.12 松下等投资", "amt": "战略融资" },
-    { "co": "Agile Robots (德国)", "round": "2026.11 Series F · $8.5B估值", "amt": "$500M" },
-    { "co": "NEURA Robotics (德国)", "round": "2026.06 Series C", "amt": "$1.4B" },
-    { "co": "Skild AI (美国)", "round": "2026.01 Series C · $14B估值", "amt": "$1.4B" },
-    { "co": "Physical Intelligence (π)", "round": "2026.05 Series C · $12B估值", "amt": "$1.0B" },
-    { "co": "Humanoid (英国)", "round": "Series A · €1.1B估值", "amt": "€133M" }
+    {
+      "co": "World Mechanics",
+      "round": "2026.12.10 Pre-Seed · a16z领投",
+      "amt": "$30M"
+    },
+    {
+      "co": "Rhoda",
+      "round": "2026.12 Series A",
+      "amt": "$450M"
+    },
+    {
+      "co": "智元机器人 AgiBot",
+      "round": "2026.12 新轮融资",
+      "amt": "数十亿元"
+    },
+    {
+      "co": "Noble Machines (美国)",
+      "round": "2026.12 松下等投资",
+      "amt": "战略融资"
+    },
+    {
+      "co": "Agile Robots (德国)",
+      "round": "2026.11 Series F · $8.5B估值",
+      "amt": "$500M"
+    },
+    {
+      "co": "NEURA Robotics (德国)",
+      "round": "2026.06 Series C",
+      "amt": "$1.4B"
+    },
+    {
+      "co": "Skild AI (美国)",
+      "round": "2026.01 Series C · $14B估值",
+      "amt": "$1.4B"
+    },
+    {
+      "co": "Physical Intelligence (π)",
+      "round": "2026.05 Series C · $12B估值",
+      "amt": "$1.0B"
+    },
+    {
+      "co": "Humanoid (英国)",
+      "round": "Series A · €1.1B估值",
+      "amt": "€133M"
+    }
   ],
   "guestNotes": [
-    { "country": "🇲🇽 墨西哥 · Mexico", "cls": "mx", "author": "Team Pumas · 2026", "quote": "“The perfect place for international cooperation and understanding! Bridging cultures while having a nice drink and resting.”", "trans": "促进国际合作与理解的绝佳之地！在惬意小酌与休憩中架起文化桥梁。" },
-    { "country": "🇨🇺 古巴 · Cuba", "cls": "cu", "author": "Team Pumas & Cuba", "quote": "“El mejor lugar para trabajar mientras tomas un café. La atmosfera para trabajar es super, hay que tener más experiencias así. Abrazo de Team Pumas y también de Cuba.”", "trans": "边喝咖啡边工作的最佳场所，氛围超棒！来自 Team Pumas 与古巴的拥抱。" },
-    { "country": "🇬🇧 英国 · UK", "cls": "uk", "author": "Al Sanson", "quote": "“Thank you for the help. You are Great. — from Al Sanson 'UK'”", "trans": "感谢你们的帮助，你们太棒了！—— 来自英国的 Al Sanson" },
-    { "country": "🇰🇷 韩国 · South Korea", "cls": "kr", "author": "2026.11.25", "quote": "“아이스리본… 커피 맛있어요 (2026.11.25)”", "trans": "在冰丝带……咖啡很好喝！（2026.11.25）" },
-    { "country": "🇦🇪 阿联酋 · UAE", "cls": "intl", "author": "Ahmed Albreiki", "quote": "“NO. 1 Coffee is in IREA. — Ahmed Albreiki”", "trans": "第一名的咖啡就在冰丝带具身智能创新工坊（IREA）！" },
-    { "country": "🇨🇳 中国 · China", "cls": "cn", "author": "2026.08.15", "quote": "“科技再发达，都在为我们人类的温暖、温度、情感、和眼泪，要不是最重要！！！”", "trans": "2026 年 8 月 15 日 · 致敬有温度的人机共融时代" },
-    { "country": "🌐 国际战队 · Team", "cls": "intl", "author": "2026.08.26", "quote": "“Nice co-working space for innovation & entertainment. Hope to see more here next time! Thanks for all ur warm support!”", "trans": "兼具创新与乐趣的共创空间，期待下次再相聚，感谢热情支持！" },
-    { "country": "🌐 国际战队 · Robotics", "cls": "intl", "author": "2nd Robot...", "quote": "“Lovely place for co-space idea generation and general brainstorming. Thank you for having us and for the great coffee!”", "trans": "激发创意与头脑风暴的绝佳共创空间，感谢热情接待和超棒的咖啡！" },
-    { "country": "🌐 国际选手 · Fellow", "cls": "intl", "author": "- S. -", "quote": "“I'm so glad to encounter my fellows here. Thank you ~ 我很高兴在这里”", "trans": "很高兴在这里与同行伙伴相遇，谢谢！" },
-    { "country": "🇨🇳 中国 · China", "cls": "cn", "author": "冰丝带访客", "quote": "“空间很安逸，服务很热情，工作之余静下来喝一杯咖啡，很不错 ^_^”", "trans": "来自冰丝带日常研发与交流访客的暖心手记" }
+    {
+      "country": "🇲🇽 墨西哥 · Mexico",
+      "cls": "mx",
+      "author": "Team Pumas · 2026",
+      "quote": "“The perfect place for international cooperation and understanding! Bridging cultures while having a nice drink and resting.”",
+      "trans": "促进国际合作与理解的绝佳之地！在惬意小酌与休憩中架起文化桥梁。"
+    },
+    {
+      "country": "🇨🇺 古巴 · Cuba",
+      "cls": "cu",
+      "author": "Team Pumas & Cuba",
+      "quote": "“El mejor lugar para trabajar mientras tomas un café. La atmosfera para trabajar es super, hay que tener más experiencias así. Abrazo de Team Pumas y también de Cuba.”",
+      "trans": "边喝咖啡边工作的最佳场所，氛围超棒！来自 Team Pumas 与古巴的拥抱。"
+    },
+    {
+      "country": "🇬🇧 英国 · UK",
+      "cls": "uk",
+      "author": "Al Sanson",
+      "quote": "“Thank you for the help. You are Great. — from Al Sanson 'UK'”",
+      "trans": "感谢你们的帮助，你们太棒了！—— 来自英国的 Al Sanson"
+    },
+    {
+      "country": "🇰🇷 韩国 · South Korea",
+      "cls": "kr",
+      "author": "2026.11.25",
+      "quote": "“아이스리본… 커피 맛있어요 (2026.11.25)”",
+      "trans": "在冰丝带……咖啡很好喝！（2026.11.25）"
+    },
+    {
+      "country": "🇦🇪 阿联酋 · UAE",
+      "cls": "intl",
+      "author": "Ahmed Albreiki",
+      "quote": "“NO. 1 Coffee is in IREA. — Ahmed Albreiki”",
+      "trans": "第一名的咖啡就在冰丝带具身智能创新工坊（IREA）！"
+    },
+    {
+      "country": "🇨🇳 中国 · China",
+      "cls": "cn",
+      "author": "2026.08.15",
+      "quote": "“科技再发达，都在为我们人类的温暖、温度、情感、和眼泪，要不是最重要！！！”",
+      "trans": "2026 年 8 月 15 日 · 致敬有温度的人机共融时代"
+    },
+    {
+      "country": "🌐 国际战队 · Team",
+      "cls": "intl",
+      "author": "2026.08.26",
+      "quote": "“Nice co-working space for innovation & entertainment. Hope to see more here next time! Thanks for all ur warm support!”",
+      "trans": "兼具创新与乐趣的共创空间，期待下次再相聚，感谢热情支持！"
+    },
+    {
+      "country": "🌐 国际战队 · Robotics",
+      "cls": "intl",
+      "author": "2nd Robot...",
+      "quote": "“Lovely place for co-space idea generation and general brainstorming. Thank you for having us and for the great coffee!”",
+      "trans": "激发创意与头脑风暴的绝佳共创空间，感谢热情接待和超棒的咖啡！"
+    },
+    {
+      "country": "🌐 国际选手 · Fellow",
+      "cls": "intl",
+      "author": "- S. -",
+      "quote": "“I'm so glad to encounter my fellows here. Thank you ~ 我很高兴在这里”",
+      "trans": "很高兴在这里与同行伙伴相遇，谢谢！"
+    },
+    {
+      "country": "🇨🇳 中国 · China",
+      "cls": "cn",
+      "author": "冰丝带访客",
+      "quote": "“空间很安逸，服务很热情，工作之余静下来喝一杯咖啡，很不错 ^_^”",
+      "trans": "来自冰丝带日常研发与交流访客的暖心手记"
+    }
   ],
   "focusRegions": [
-    { "name": "北京 · 冰丝带 IREA", "desc": "H1 北京市融资 ¥355亿（100起），联络 7 国研发与赛事生态" },
-    { "name": "德国 · 慕尼黑 / 麦琴根", "desc": "NEURA ($1.4B) 与 Agile Robots ($500M) 领跑欧洲工业具身" },
-    { "name": "英国 · 伦敦", "desc": "Humanoid 获 €133M A轮；英国选手 Al Sanson 留下感谢寄语" },
-    { "name": "日本 & 韩国 · 东亚协同", "desc": "松下投资 Noble Machines；日本 Turing ($43M)；韩国访客点赞 IREA" },
-    { "name": "墨西哥 · 古巴 · 巴西", "desc": "拉美与加勒比联络节点；Team Pumas 留下英西双语共创手记" }
+    {
+      "name": "北京 · 冰丝带 IREA",
+      "desc": "H1 北京市融资 ¥355亿（100起），联络 7 国研发与赛事生态"
+    },
+    {
+      "name": "德国 · 慕尼黑 / 麦琴根",
+      "desc": "NEURA ($1.4B) 与 Agile Robots ($500M) 领跑欧洲工业具身"
+    },
+    {
+      "name": "英国 · 伦敦",
+      "desc": "Humanoid 获 €133M A轮；英国选手 Al Sanson 留下感谢寄语"
+    },
+    {
+      "name": "日本 & 韩国 · 东亚协同",
+      "desc": "松下投资 Noble Machines；日本 Turing ($43M)；韩国访客点赞 IREA"
+    },
+    {
+      "name": "墨西哥 · 古巴 · 巴西",
+      "desc": "拉美与加勒比联络节点；Team Pumas 留下英西双语共创手记"
+    }
   ]
 }

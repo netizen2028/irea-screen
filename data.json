@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-09 13:26 (UTC+8)",
+  "updatedAt": "2026-12-10 09:38 (UTC+8)",
   "marquee": [
     {
       "pill": "今日快讯",
       "cls": "cyan",
-      "text": "Why biomechanical accuracy matters more than photorealism in humanoid training（The Robot Report）"
+      "text": "Inside Neuralink’s brain-controlled robot arm（The Robot Report）"
     },
     {
       "pill": "国内重磅",
@@ -68,7 +68,7 @@
   "hotNews": [
     {
       "rank": 1,
-      "title": "Why biomechanical accuracy matters more than photorealism in humanoid training",
+      "title": "Inside Neuralink’s brain-controlled robot arm",
       "tag": "全球动态",
       "source": "The Robot Report",
       "date": "Wed, 09 Dec 2026",
@@ -76,34 +76,34 @@
     },
     {
       "rank": 2,
-      "title": "Burro’s mobile robots finding new fields of work",
+      "title": "A surgeon’s take on J&J’s Monarch robot for kidney stones",
       "tag": "全球动态",
       "source": "The Robot Report",
-      "date": "Tue, 08 Dec 2026",
+      "date": "Wed, 09 Dec 2026",
       "heat": 96
     },
     {
       "rank": 3,
-      "title": "AMD acquires robotics simulation developer Robotec.ai",
+      "title": "Why biomechanical accuracy matters more than photorealism in humanoid training",
       "tag": "全球动态",
       "source": "The Robot Report",
-      "date": "Mon, 07 Dec 2026",
+      "date": "Wed, 09 Dec 2026",
       "heat": 94
     },
     {
       "rank": 4,
-      "title": "Inside Motional’s road to driverless robotaxis with Uber",
+      "title": "Burro’s mobile robots finding new fields of work",
       "tag": "全球动态",
       "source": "The Robot Report",
-      "date": "Mon, 07 Dec 2026",
+      "date": "Tue, 08 Dec 2026",
       "heat": 92
     },
     {
       "rank": 5,
-      "title": "How to choose the right perception for mobile robots",
+      "title": "AMD acquires robotics simulation developer Robotec.ai",
       "tag": "全球动态",
       "source": "The Robot Report",
-      "date": "Sat, 05 Dec 2026",
+      "date": "Mon, 07 Dec 2026",
       "heat": 90
     },
     {

@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-10 10:01 (UTC+8)",
+  "updatedAt": "2026-12-11 20:04 (UTC+8)",
   "marquee": [
     {
       "pill": "今日热点",
       "cls": "cyan",
-      "text": "ARLOG turns AutoStore ports into 24/7 automated picking stations（The Robot Report）"
+      "text": "地瓜机器人王丛：具身智能赛道“降温”是必然 行业距大规模落地还有卡点（东方财富网）"
     },
     {
       "pill": "最新动态",
       "cls": "",
-      "text": "World Mechanics launches with $30 million to peer inside the AI that powers robots（TechCrunch Robotics）"
+      "text": "2026 高通具身智能与机器人开发者大赛圆满收官（中华网）"
     },
     {
       "pill": "全球追踪",
       "cls": "amber",
-      "text": "Inside Neuralink’s brain-controlled robot arm（The Robot Report）"
+      "text": "全球人形机器人市场Q3出货16000台 工业和商业应用正缓慢扩张（财联社）"
     },
     {
       "pill": "国内量产",
@@ -69,82 +69,82 @@
   "hotNews": [
     {
       "rank": 1,
-      "title": "ARLOG turns AutoStore ports into 24/7 automated picking stations",
-      "tag": "国际产业",
-      "source": "The Robot Report",
-      "date": "2026.12.10",
+      "title": "地瓜机器人王丛：具身智能赛道“降温”是必然 行业距大规模落地还有卡点",
+      "tag": "行业动态",
+      "source": "东方财富网",
+      "date": "2026.12.11",
       "heat": 98
     },
     {
       "rank": 2,
-      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-      "tag": "海外创投",
-      "source": "TechCrunch Robotics",
-      "date": "2026.12.10",
+      "title": "2026 高通具身智能与机器人开发者大赛圆满收官",
+      "tag": "行业动态",
+      "source": "中华网",
+      "date": "2026.12.11",
       "heat": 96
     },
     {
       "rank": 3,
-      "title": "Inside Neuralink’s brain-controlled robot arm",
-      "tag": "国际产业",
-      "source": "The Robot Report",
-      "date": "2026.12.10",
+      "title": "全球人形机器人市场Q3出货16000台 工业和商业应用正缓慢扩张",
+      "tag": "行业动态",
+      "source": "财联社",
+      "date": "2026.12.11",
       "heat": 94
     },
     {
       "rank": 4,
-      "title": "World Mechanics Raises $30 Million Pre-Seed Funding Led By Andreessen Horowitz To Advance Physical AI Interpretability",
-      "tag": "全球前沿",
-      "source": "Pulse 2.0",
-      "date": "2026.12.10",
+      "title": "具身智能周报｜单笔合同首破 5 亿元，人形机器人从展台转向产线",
+      "tag": "行业动态",
+      "source": "证券之星",
+      "date": "2026.12.11",
       "heat": 92
     },
     {
       "rank": 5,
-      "title": "只想低调招兵买马？Anthropic紧急撤回人形机器人相关招聘启事",
+      "title": "“智汇上地·工创未来”ENGI-X 2026具身智能黑客松挑战赛举行",
       "tag": "行业动态",
-      "source": "财联社",
-      "date": "2026.12.10",
+      "source": "北京大学新闻网",
+      "date": "2026.12.11",
       "heat": 90
     },
     {
       "rank": 6,
-      "title": "A surgeon’s take on J&J’s Monarch robot for kidney stones",
-      "tag": "国际产业",
-      "source": "The Robot Report",
-      "date": "2026.12.09",
+      "title": "World Mechanics Raises $30M in Pre-Seed Funding for Physical AI Interpretability",
+      "tag": "全球前沿",
+      "source": "HPCwire",
+      "date": "2026.12.11",
       "heat": 88
     },
     {
       "rank": 7,
-      "title": "银河通用董事长：人形机器人万台交付拐点将至，行业还是缺一个“大脑”",
+      "title": "具身智能“GPT时刻”基本接近临界点 机器人产业从主题预期迈向业绩兑现",
       "tag": "行业动态",
-      "source": "ThePaper.cn",
-      "date": "2026.12.09",
+      "source": "21财经",
+      "date": "2026.12.11",
       "heat": 86
     },
     {
       "rank": 8,
-      "title": "中国首度展示人形机器人士兵",
-      "tag": "行业动态",
-      "source": "BBC",
-      "date": "2026.12.09",
+      "title": "How Hai Robotics doubled its contracted robots in three months",
+      "tag": "国际产业",
+      "source": "The Robot Report",
+      "date": "2026.12.11",
       "heat": 84
     },
     {
       "rank": 9,
-      "title": "155项供给、40项需求，成都发布具身智能和量子科技领域供需机会清单",
-      "tag": "行业动态",
-      "source": "四川新闻",
-      "date": "2026.12.09",
+      "title": "Black Forest Labs acquires mimic robotics",
+      "tag": "国际产业",
+      "source": "The Robot Report",
+      "date": "2026.12.11",
       "heat": 82
     },
     {
       "rank": 10,
-      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-      "tag": "海外创投",
-      "source": "TechCrunch Robotics",
-      "date": "2026.12.09",
+      "title": "Teradyne Robotics sues China’s Dobot over cobot patents",
+      "tag": "国际产业",
+      "source": "The Robot Report",
+      "date": "2026.12.11",
       "heat": 80
     }
   ],

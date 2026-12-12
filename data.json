@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-12 20:21 (UTC+8)",
+  "updatedAt": "2026-12-12 22:55 (UTC+8)",
   "marquee": [
     {
       "pill": "今日热点",
       "cls": "cyan",
-      "text": "The hidden data problem holding back physical AI（The Robot Report）"
+      "text": "识别花瓶、分辨花材，具身智能机器人现场插花（大洋网）"
     },
     {
       "pill": "最新动态",
       "cls": "",
-      "text": "Why cataract surgery is an eye-opening challenge for robots（The Robot Report）"
+      "text": "这一协议在四川自贡签署，助力具身智能与盐帮菜“双向奔赴”（中国科技网）"
     },
     {
       "pill": "全球追踪",
       "cls": "amber",
-      "text": "World Mechanics Raises $30M in Pre-Seed Funding for Physical AI Interpretability（HPCwire）"
+      "text": "青岛破局“数据孤岛”，为具身智能“解渴”（青岛新闻网）"
     },
     {
       "pill": "国内量产",
@@ -69,82 +69,82 @@
   "hotNews": [
     {
       "rank": 1,
-      "title": "The hidden data problem holding back physical AI",
-      "tag": "国际产业",
-      "source": "The Robot Report",
+      "title": "识别花瓶、分辨花材，具身智能机器人现场插花",
+      "tag": "行业动态",
+      "source": "大洋网",
       "date": "2026.12.12",
       "heat": 98
     },
     {
       "rank": 2,
-      "title": "Why cataract surgery is an eye-opening challenge for robots",
-      "tag": "国际产业",
-      "source": "The Robot Report",
+      "title": "这一协议在四川自贡签署，助力具身智能与盐帮菜“双向奔赴”",
+      "tag": "行业动态",
+      "source": "中国科技网",
       "date": "2026.12.12",
       "heat": 96
     },
     {
       "rank": 3,
-      "title": "World Mechanics Raises $30M in Pre-Seed Funding for Physical AI Interpretability",
-      "tag": "全球前沿",
-      "source": "HPCwire",
-      "date": "2026.12.11",
+      "title": "青岛破局“数据孤岛”，为具身智能“解渴”",
+      "tag": "行业动态",
+      "source": "青岛新闻网",
+      "date": "2026.12.12",
       "heat": 94
     },
     {
       "rank": 4,
-      "title": "How Hai Robotics doubled its contracted robots in three months",
-      "tag": "国际产业",
-      "source": "The Robot Report",
-      "date": "2026.12.11",
+      "title": "大晓机器人王晓刚：人形机器人的“ChatGPT 时刻”就在一年内，但进家庭比较难",
+      "tag": "行业动态",
+      "source": "观察者网",
+      "date": "2026.12.12",
       "heat": 92
     },
     {
       "rank": 5,
-      "title": "Black Forest Labs acquires mimic robotics",
-      "tag": "国际产业",
-      "source": "The Robot Report",
-      "date": "2026.12.11",
+      "title": "岚图人形机器人“小岚”上岗 分分钟干完三个人的活儿",
+      "tag": "行业动态",
+      "source": "武汉市人民政府",
+      "date": "2026.12.12",
       "heat": 90
     },
     {
       "rank": 6,
-      "title": "Teradyne Robotics sues China’s Dobot over cobot patents",
-      "tag": "国际产业",
-      "source": "The Robot Report",
-      "date": "2026.12.11",
+      "title": "经纬恒润12月11日回应人形机器人话题：与辉羲智能合作的机器人域控制器已开始批量交付_公司新闻",
+      "tag": "行业动态",
+      "source": "证券之星",
+      "date": "2026.12.12",
       "heat": 88
     },
     {
       "rank": 7,
-      "title": "LatentWorlds Raises $31M in Seed Funding to Build Data Infrastructure for Physical AI",
-      "tag": "全球前沿",
-      "source": "AI Insider",
-      "date": "2026.12.10",
+      "title": "The hidden data problem holding back physical AI",
+      "tag": "国际产业",
+      "source": "The Robot Report",
+      "date": "2026.12.12",
       "heat": 86
     },
     {
       "rank": 8,
-      "title": "ARLOG turns AutoStore ports into 24/7 automated picking stations",
+      "title": "Why cataract surgery is an eye-opening challenge for robots",
       "tag": "国际产业",
       "source": "The Robot Report",
-      "date": "2026.12.10",
+      "date": "2026.12.12",
       "heat": 84
     },
     {
       "rank": 9,
-      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-      "tag": "海外创投",
-      "source": "TechCrunch Robotics",
-      "date": "2026.12.10",
+      "title": "World Mechanics Raises $30M in Pre-Seed Funding for Physical AI Interpretability",
+      "tag": "全球前沿",
+      "source": "HPCwire",
+      "date": "2026.12.11",
       "heat": 82
     },
     {
       "rank": 10,
-      "title": "Along With Frontier Labs, These Are The Other Leading Startup Sectors Where Funding More Than Doubled In 2026",
-      "tag": "全球前沿",
-      "source": "Crunchbase News",
-      "date": "2026.12.09",
+      "title": "How Hai Robotics doubled its contracted robots in three months",
+      "tag": "国际产业",
+      "source": "The Robot Report",
+      "date": "2026.12.11",
       "heat": 80
     }
   ],

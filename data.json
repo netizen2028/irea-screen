@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-12 01:07 (UTC+8)",
+  "updatedAt": "2026-12-12 20:21 (UTC+8)",
   "marquee": [
     {
       "pill": "今日热点",
       "cls": "cyan",
-      "text": "走出东莞赴深圳推介！东莞具身智能训练场向全国发出产业邀约（21财经）"
+      "text": "The hidden data problem holding back physical AI（The Robot Report）"
     },
     {
       "pill": "最新动态",
       "cls": "",
-      "text": "Defense Physical AI Roundup: Carnegie Robotics Wins $605.7M US Army Contract as Auterion Raises $150M in Series C Funding（AI Insider）"
+      "text": "Why cataract surgery is an eye-opening challenge for robots（The Robot Report）"
     },
     {
       "pill": "全球追踪",
       "cls": "amber",
-      "text": "海报观察｜场景先行，为山东具身智能蓄势赋能-新闻中心（东营日报）"
+      "text": "World Mechanics Raises $30M in Pre-Seed Funding for Physical AI Interpretability（HPCwire）"
     },
     {
       "pill": "国内量产",
@@ -69,82 +69,82 @@
   "hotNews": [
     {
       "rank": 1,
-      "title": "走出东莞赴深圳推介！东莞具身智能训练场向全国发出产业邀约",
-      "tag": "行业动态",
-      "source": "21财经",
-      "date": "2026.12.11",
+      "title": "The hidden data problem holding back physical AI",
+      "tag": "国际产业",
+      "source": "The Robot Report",
+      "date": "2026.12.12",
       "heat": 98
     },
     {
       "rank": 2,
-      "title": "Defense Physical AI Roundup: Carnegie Robotics Wins $605.7M US Army Contract as Auterion Raises $150M in Series C Funding",
-      "tag": "全球前沿",
-      "source": "AI Insider",
-      "date": "2026.12.11",
+      "title": "Why cataract surgery is an eye-opening challenge for robots",
+      "tag": "国际产业",
+      "source": "The Robot Report",
+      "date": "2026.12.12",
       "heat": 96
     },
     {
       "rank": 3,
-      "title": "海报观察｜场景先行，为山东具身智能蓄势赋能-新闻中心",
-      "tag": "行业动态",
-      "source": "东营日报",
+      "title": "World Mechanics Raises $30M in Pre-Seed Funding for Physical AI Interpretability",
+      "tag": "全球前沿",
+      "source": "HPCwire",
       "date": "2026.12.11",
       "heat": 94
     },
     {
       "rank": 4,
-      "title": "2026 高通具身智能与机器人开发者大赛圆满收官",
-      "tag": "行业动态",
-      "source": "中华网",
+      "title": "How Hai Robotics doubled its contracted robots in three months",
+      "tag": "国际产业",
+      "source": "The Robot Report",
       "date": "2026.12.11",
       "heat": 92
     },
     {
       "rank": 5,
-      "title": "在我区 具身智能找到场景 找到伙伴 找到订单",
-      "tag": "行业动态",
-      "source": "杨浦区人民政府",
+      "title": "Black Forest Labs acquires mimic robotics",
+      "tag": "国际产业",
+      "source": "The Robot Report",
       "date": "2026.12.11",
       "heat": 90
     },
     {
       "rank": 6,
-      "title": "长春净月高新区剑指寒区具身智能产业高地",
-      "tag": "行业动态",
-      "source": "新华网",
+      "title": "Teradyne Robotics sues China’s Dobot over cobot patents",
+      "tag": "国际产业",
+      "source": "The Robot Report",
       "date": "2026.12.11",
       "heat": 88
     },
     {
       "rank": 7,
-      "title": "World Mechanics Raises $30M in Pre-Seed Funding for Physical AI Interpretability",
+      "title": "LatentWorlds Raises $31M in Seed Funding to Build Data Infrastructure for Physical AI",
       "tag": "全球前沿",
-      "source": "HPCwire",
-      "date": "2026.12.11",
+      "source": "AI Insider",
+      "date": "2026.12.10",
       "heat": 86
     },
     {
       "rank": 8,
-      "title": "观察｜大模型厂商加速布局机器人，具身智能企业为何不慌？",
-      "tag": "行业动态",
-      "source": "东方财富网",
-      "date": "2026.12.11",
+      "title": "ARLOG turns AutoStore ports into 24/7 automated picking stations",
+      "tag": "国际产业",
+      "source": "The Robot Report",
+      "date": "2026.12.10",
       "heat": 84
     },
     {
       "rank": 9,
-      "title": "How Hai Robotics doubled its contracted robots in three months",
-      "tag": "国际产业",
-      "source": "The Robot Report",
-      "date": "2026.12.11",
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "tag": "海外创投",
+      "source": "TechCrunch Robotics",
+      "date": "2026.12.10",
       "heat": 82
     },
     {
       "rank": 10,
-      "title": "Black Forest Labs acquires mimic robotics",
-      "tag": "国际产业",
-      "source": "The Robot Report",
-      "date": "2026.12.11",
+      "title": "Along With Frontier Labs, These Are The Other Leading Startup Sectors Where Funding More Than Doubled In 2026",
+      "tag": "全球前沿",
+      "source": "Crunchbase News",
+      "date": "2026.12.09",
       "heat": 80
     }
   ],

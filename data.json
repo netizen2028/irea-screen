@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-13 23:00 (UTC+8)",
+  "updatedAt": "2026-12-15 00:21 (UTC+8)",
   "marquee": [
     {
       "pill": "今日热点",
       "cls": "cyan",
-      "text": "优必选入列中东首只人形机器人ETF前十，居中国核心资产权重之首（新浪网）"
+      "text": "2027年人形机器人半马从“速度比拼”转向“能力检验”（新华网）"
     },
     {
       "pill": "最新动态",
       "cls": "",
-      "text": "传感器赋能具身智能：机器人如何拥有“感官神经”？（中新经纬）"
+      "text": "China's Daimon Robotics Raises Hundreds of Millions of Yuan in Funding for Physical AI Development（AI Insider）"
     },
     {
       "pill": "全球追踪",
       "cls": "amber",
-      "text": "广东具身智能如何造“手”？进厂前先突破“三小三大”难题（21财经）"
+      "text": "今年以来北京人形机器人出货量全国第一（中国新闻网）"
     },
     {
       "pill": "国内量产",
@@ -69,81 +69,81 @@
   "hotNews": [
     {
       "rank": 1,
-      "title": "优必选入列中东首只人形机器人ETF前十，居中国核心资产权重之首",
+      "title": "2027年人形机器人半马从“速度比拼”转向“能力检验”",
       "tag": "行业动态",
-      "source": "新浪网",
-      "date": "2026.12.13",
+      "source": "新华网",
+      "date": "2026.12.14",
       "heat": 98
     },
     {
       "rank": 2,
-      "title": "传感器赋能具身智能：机器人如何拥有“感官神经”？",
-      "tag": "行业动态",
-      "source": "中新经纬",
-      "date": "2026.12.13",
+      "title": "China's Daimon Robotics Raises Hundreds of Millions of Yuan in Funding for Physical AI Development",
+      "tag": "全球前沿",
+      "source": "AI Insider",
+      "date": "2026.12.14",
       "heat": 96
     },
     {
       "rank": 3,
-      "title": "广东具身智能如何造“手”？进厂前先突破“三小三大”难题",
+      "title": "今年以来北京人形机器人出货量全国第一",
       "tag": "行业动态",
-      "source": "21财经",
-      "date": "2026.12.13",
+      "source": "中国新闻网",
+      "date": "2026.12.14",
       "heat": 94
     },
     {
       "rank": 4,
-      "title": "农业农村部具身智能农业机器人重点实验室揭牌",
+      "title": "榕生智造·具身智能产业供需对接大会举行",
       "tag": "行业动态",
-      "source": "新华网江苏频道",
-      "date": "2026.12.13",
+      "source": "中国科技网",
+      "date": "2026.12.14",
       "heat": 92
     },
     {
       "rank": 5,
-      "title": "岚图人形机器人“小岚”上岗 分分钟干完三个人的活儿",
+      "title": "珞石机器人于文进：具身智能“大脑”进化将释放本体增量需求",
       "tag": "行业动态",
-      "source": "武汉市人民政府",
-      "date": "2026.12.12",
+      "source": "中国经营网",
+      "date": "2026.12.14",
       "heat": 90
     },
     {
       "rank": 6,
-      "title": "The hidden data problem holding back physical AI",
-      "tag": "国际产业",
-      "source": "The Robot Report",
-      "date": "2026.12.12",
+      "title": "缝纫人形机器人、MEMS成像芯片、非侵入式脑机接口......10个新一代信息技术项目各展风采丨前沿大赛·起点赛",
+      "tag": "行业动态",
+      "source": "国际科技创新中心",
+      "date": "2026.12.14",
       "heat": 88
     },
     {
       "rank": 7,
-      "title": "Why cataract surgery is an eye-opening challenge for robots",
-      "tag": "国际产业",
-      "source": "The Robot Report",
-      "date": "2026.12.12",
+      "title": "2027北京亦庄人形机器人半程马拉松新闻发布会_视频北京-首都之窗",
+      "tag": "行业动态",
+      "source": "北京市人民政府门户网站",
+      "date": "2026.12.14",
       "heat": 86
     },
     {
       "rank": 8,
-      "title": "World Mechanics Raises $30M in Pre-Seed Funding for Physical AI Interpretability",
-      "tag": "全球前沿",
-      "source": "HPCwire",
-      "date": "2026.12.11",
+      "title": "The hidden data problem holding back physical AI",
+      "tag": "国际产业",
+      "source": "The Robot Report",
+      "date": "2026.12.12",
       "heat": 84
     },
     {
       "rank": 9,
-      "title": "How Hai Robotics doubled its contracted robots in three months",
+      "title": "Why cataract surgery is an eye-opening challenge for robots",
       "tag": "国际产业",
       "source": "The Robot Report",
-      "date": "2026.12.11",
+      "date": "2026.12.12",
       "heat": 82
     },
     {
       "rank": 10,
-      "title": "Black Forest Labs acquires mimic robotics",
-      "tag": "国际产业",
-      "source": "The Robot Report",
+      "title": "World Mechanics Raises $30M in Pre-Seed Funding for Physical AI Interpretability",
+      "tag": "全球前沿",
+      "source": "HPCwire",
       "date": "2026.12.11",
       "heat": 80
     }

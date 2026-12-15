@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-15 00:21 (UTC+8)",
+  "updatedAt": "2026-12-16 04:53 (UTC+8)",
   "marquee": [
     {
       "pill": "今日热点",
       "cls": "cyan",
-      "text": "2027年人形机器人半马从“速度比拼”转向“能力检验”（新华网）"
+      "text": "Will a cuter robot get physical AI into homes faster?（TechCrunch Robotics）"
     },
     {
       "pill": "最新动态",
       "cls": "",
-      "text": "China's Daimon Robotics Raises Hundreds of Millions of Yuan in Funding for Physical AI Development（AI Insider）"
+      "text": "人形机器人板块再掀涨停潮！GPT-6.3 Astra催化，具身智能竞争进入执行层（财联社）"
     },
     {
       "pill": "全球追踪",
       "cls": "amber",
-      "text": "今年以来北京人形机器人出货量全国第一（中国新闻网）"
+      "text": "市场监管总局：围绕AI、具身智能、量子科技等领域研究评价体系（21财经）"
     },
     {
       "pill": "国内量产",
@@ -69,82 +69,82 @@
   "hotNews": [
     {
       "rank": 1,
-      "title": "2027年人形机器人半马从“速度比拼”转向“能力检验”",
-      "tag": "行业动态",
-      "source": "新华网",
-      "date": "2026.12.14",
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "tag": "海外创投",
+      "source": "TechCrunch Robotics",
+      "date": "2026.12.16",
       "heat": 98
     },
     {
       "rank": 2,
-      "title": "China's Daimon Robotics Raises Hundreds of Millions of Yuan in Funding for Physical AI Development",
-      "tag": "全球前沿",
-      "source": "AI Insider",
-      "date": "2026.12.14",
+      "title": "人形机器人板块再掀涨停潮！GPT-6.3 Astra催化，具身智能竞争进入执行层",
+      "tag": "行业动态",
+      "source": "财联社",
+      "date": "2026.12.15",
       "heat": 96
     },
     {
       "rank": 3,
-      "title": "今年以来北京人形机器人出货量全国第一",
+      "title": "市场监管总局：围绕AI、具身智能、量子科技等领域研究评价体系",
       "tag": "行业动态",
-      "source": "中国新闻网",
-      "date": "2026.12.14",
+      "source": "21财经",
+      "date": "2026.12.15",
       "heat": 94
     },
     {
       "rank": 4,
-      "title": "榕生智造·具身智能产业供需对接大会举行",
+      "title": "人形机器人融资加仓与ETF纳入，谁在买",
       "tag": "行业动态",
-      "source": "中国科技网",
-      "date": "2026.12.14",
+      "source": "同花顺",
+      "date": "2026.12.15",
       "heat": 92
     },
     {
       "rank": 5,
-      "title": "珞石机器人于文进：具身智能“大脑”进化将释放本体增量需求",
+      "title": "每台机器人须独立跑完全程 2027北京亦庄人形机器人半马难度升级",
       "tag": "行业动态",
-      "source": "中国经营网",
-      "date": "2026.12.14",
+      "source": "北京市人民政府门户网站",
+      "date": "2026.12.15",
       "heat": 90
     },
     {
       "rank": 6,
-      "title": "缝纫人形机器人、MEMS成像芯片、非侵入式脑机接口......10个新一代信息技术项目各展风采丨前沿大赛·起点赛",
+      "title": "今年以来北京人形机器人出货量全国第一_中新社_北京分社",
       "tag": "行业动态",
-      "source": "国际科技创新中心",
-      "date": "2026.12.14",
+      "source": "北京新闻",
+      "date": "2026.12.15",
       "heat": 88
     },
     {
       "rank": 7,
-      "title": "2027北京亦庄人形机器人半程马拉松新闻发布会_视频北京-首都之窗",
+      "title": "2027年人形机器人半马从“速度比拼”转向“能力检验”",
       "tag": "行业动态",
-      "source": "北京市人民政府门户网站",
+      "source": "新华网",
       "date": "2026.12.14",
       "heat": 86
     },
     {
       "rank": 8,
-      "title": "The hidden data problem holding back physical AI",
-      "tag": "国际产业",
-      "source": "The Robot Report",
-      "date": "2026.12.12",
+      "title": "China's Daimon Robotics Raises Hundreds of Millions of Yuan in Funding for Physical AI Development",
+      "tag": "全球前沿",
+      "source": "AI Insider",
+      "date": "2026.12.14",
       "heat": 84
     },
     {
       "rank": 9,
-      "title": "Why cataract surgery is an eye-opening challenge for robots",
-      "tag": "国际产业",
-      "source": "The Robot Report",
-      "date": "2026.12.12",
-      "heat": 82
-    },
-    {
-      "rank": 10,
       "title": "World Mechanics Raises $30M in Pre-Seed Funding for Physical AI Interpretability",
       "tag": "全球前沿",
       "source": "HPCwire",
       "date": "2026.12.11",
+      "heat": 82
+    },
+    {
+      "rank": 10,
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "tag": "海外创投",
+      "source": "TechCrunch Robotics",
+      "date": "2026.12.10",
       "heat": 80
     }
   ],

@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-16 04:53 (UTC+8)",
+  "updatedAt": "2026-12-16 20:52 (UTC+8)",
   "marquee": [
     {
       "pill": "今日热点",
       "cls": "cyan",
-      "text": "Will a cuter robot get physical AI into homes faster?（TechCrunch Robotics）"
+      "text": "北京科技大学成立具身智能研究院（中国新闻网）"
     },
     {
       "pill": "最新动态",
       "cls": "",
-      "text": "人形机器人板块再掀涨停潮！GPT-6.3 Astra催化，具身智能竞争进入执行层（财联社）"
+      "text": "高华科技：研发并推出人形机器人行业传感器设计方案（证券之星）"
     },
     {
       "pill": "全球追踪",
       "cls": "amber",
-      "text": "市场监管总局：围绕AI、具身智能、量子科技等领域研究评价体系（21财经）"
+      "text": "超维动力CEO喻杰：具身智能企业的竞争边界正在改变（中国经营网）"
     },
     {
       "pill": "国内量产",
@@ -69,58 +69,58 @@
   "hotNews": [
     {
       "rank": 1,
-      "title": "Will a cuter robot get physical AI into homes faster?",
-      "tag": "海外创投",
-      "source": "TechCrunch Robotics",
+      "title": "北京科技大学成立具身智能研究院",
+      "tag": "行业动态",
+      "source": "中国新闻网",
       "date": "2026.12.16",
       "heat": 98
     },
     {
       "rank": 2,
-      "title": "人形机器人板块再掀涨停潮！GPT-6.3 Astra催化，具身智能竞争进入执行层",
+      "title": "高华科技：研发并推出人形机器人行业传感器设计方案",
       "tag": "行业动态",
-      "source": "财联社",
-      "date": "2026.12.15",
+      "source": "证券之星",
+      "date": "2026.12.16",
       "heat": 96
     },
     {
       "rank": 3,
-      "title": "市场监管总局：围绕AI、具身智能、量子科技等领域研究评价体系",
+      "title": "超维动力CEO喻杰：具身智能企业的竞争边界正在改变",
       "tag": "行业动态",
-      "source": "21财经",
-      "date": "2026.12.15",
+      "source": "中国经营网",
+      "date": "2026.12.16",
       "heat": 94
     },
     {
       "rank": 4,
-      "title": "人形机器人融资加仓与ETF纳入，谁在买",
+      "title": "关注应用场景、灵巧操作，这场赛事推动具身智能技术从赛场走向市场",
       "tag": "行业动态",
-      "source": "同花顺",
-      "date": "2026.12.15",
+      "source": "珠海网",
+      "date": "2026.12.16",
       "heat": 92
     },
     {
       "rank": 5,
-      "title": "每台机器人须独立跑完全程 2027北京亦庄人形机器人半马难度升级",
+      "title": "马斯克回应！Optimus被曝明年上岗清洁Cybercab 人形机器人应用场景再拓展",
       "tag": "行业动态",
-      "source": "北京市人民政府门户网站",
-      "date": "2026.12.15",
+      "source": "财联社",
+      "date": "2026.12.16",
       "heat": 90
     },
     {
       "rank": 6,
-      "title": "今年以来北京人形机器人出货量全国第一_中新社_北京分社",
+      "title": "中国人形机器人亮相墨西哥主题跑",
       "tag": "行业动态",
-      "source": "北京新闻",
-      "date": "2026.12.15",
+      "source": "新华网",
+      "date": "2026.12.16",
       "heat": 88
     },
     {
       "rank": 7,
-      "title": "2027年人形机器人半马从“速度比拼”转向“能力检验”",
-      "tag": "行业动态",
-      "source": "新华网",
-      "date": "2026.12.14",
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "tag": "海外创投",
+      "source": "TechCrunch Robotics",
+      "date": "2026.12.16",
       "heat": 86
     },
     {

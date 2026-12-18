@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-17 15:44 (UTC+8)",
+  "updatedAt": "2026-12-18 15:10 (UTC+8)",
   "marquee": [
     {
       "pill": "今日热点",
       "cls": "cyan",
-      "text": "个股异动 | 人形机器人概念股维宏股份午后涨停（东方财富）"
+      "text": "九部门印发！人形机器人产业，迎重磅利好（Sohu）"
     },
     {
       "pill": "最新动态",
       "cls": "",
-      "text": "国产“能量心脏”托举人形机器人出海（新浪军事）"
+      "text": "《国家人形机器人产业标准体系建设指南（2026版）》印发（中国科技网）"
     },
     {
       "pill": "全球追踪",
       "cls": "amber",
-      "text": "具身智能之思：技术的价值在人的边界之外（财新）"
+      "text": "事关人形机器人产业，九部门联合印发重磅文件（21财经）"
     },
     {
       "pill": "国内量产",
@@ -69,82 +69,82 @@
   "hotNews": [
     {
       "rank": 1,
-      "title": "个股异动 | 人形机器人概念股维宏股份午后涨停",
+      "title": "九部门印发！人形机器人产业，迎重磅利好",
       "tag": "行业动态",
-      "source": "东方财富",
-      "date": "2026.12.17",
+      "source": "Sohu",
+      "date": "2026.12.18",
       "heat": 98
     },
     {
       "rank": 2,
-      "title": "国产“能量心脏”托举人形机器人出海",
+      "title": "《国家人形机器人产业标准体系建设指南（2026版）》印发",
       "tag": "行业动态",
-      "source": "新浪军事",
-      "date": "2026.12.17",
+      "source": "中国科技网",
+      "date": "2026.12.18",
       "heat": 96
     },
     {
       "rank": 3,
-      "title": "具身智能之思：技术的价值在人的边界之外",
+      "title": "事关人形机器人产业，九部门联合印发重磅文件",
       "tag": "行业动态",
-      "source": "财新",
-      "date": "2026.12.17",
+      "source": "21财经",
+      "date": "2026.12.18",
       "heat": 94
     },
     {
       "rank": 4,
-      "title": "“智汇上地·工创未来”ENGI-X 2026具身智能黑客松挑战赛闭幕",
+      "title": "工信部等九部门印发《国家人形机器人产业标准体系建设指南（2026版）》",
       "tag": "行业动态",
-      "source": "北京大学新闻网",
-      "date": "2026.12.17",
+      "source": "东方财富",
+      "date": "2026.12.18",
       "heat": 92
     },
     {
       "rank": 5,
-      "title": "半导体、消费电子板块走强，人形机器人持续活跃，医疗设备板块局部拉升；千亿半导体龙头瑞芯微中国基金报",
-      "tag": "行业动态",
-      "source": "中国基金报",
-      "date": "2026.12.17",
+      "title": "Physical AI Companies Have Raised $13.9 Billion In 2026, But There Are 3 Problems",
+      "tag": "全球前沿",
+      "source": "Forbes",
+      "date": "2026.12.18",
       "heat": 90
     },
     {
       "rank": 6,
-      "title": "Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue",
-      "tag": "国际产业",
-      "source": "The Robot Report",
-      "date": "2026.12.17",
+      "title": "九部门印发《国家人形机器人产业标准体系建设指南（2026版）》",
+      "tag": "行业动态",
+      "source": "通信世界网",
+      "date": "2026.12.18",
       "heat": 88
     },
     {
       "rank": 7,
-      "title": "The best of times, the worst of times: robotics investing in 2026",
-      "tag": "国际产业",
-      "source": "The Robot Report",
-      "date": "2026.12.17",
+      "title": "九部门：到2028年建成系统科学、协调配套的人形机器人产业标准体系",
+      "tag": "行业动态",
+      "source": "财联社",
+      "date": "2026.12.18",
       "heat": 86
     },
     {
       "rank": 8,
-      "title": "中国人形机器人亮相墨西哥主题跑",
-      "tag": "行业动态",
-      "source": "新华网",
-      "date": "2026.12.16",
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "tag": "海外创投",
+      "source": "TechCrunch Robotics",
+      "date": "2026.12.18",
       "heat": 84
     },
     {
       "rank": 9,
-      "title": "Human delivery drivers are showing Spot the way",
-      "tag": "国际产业",
-      "source": "The Robot Report",
-      "date": "2026.12.16",
+      "title": "Persim Labs Raises $12M in Seed Funding to Train Robots Using Human Videos and Simulation",
+      "tag": "全球前沿",
+      "source": "AI Insider",
+      "date": "2026.12.17",
       "heat": 82
     },
     {
       "rank": 10,
-      "title": "Will a cuter robot get physical AI into homes faster?",
-      "tag": "海外创投",
-      "source": "TechCrunch Robotics",
-      "date": "2026.12.16",
+      "title": "Singapore robot maker LionsBot raises US$84.4 million from Germany’s Freudenberg in physical AI push",
+      "tag": "全球前沿",
+      "source": "The Business Times",
+      "date": "2026.12.17",
       "heat": 80
     }
   ],

@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-19 14:55 (UTC+8)",
+  "updatedAt": "2026-12-20 15:04 (UTC+8)",
   "marquee": [
     {
       "pill": "今日热点",
       "cls": "cyan",
-      "text": "人形机器人产业新版国家指南发布！上海2028年前推动8000台进工厂（上观新闻）"
+      "text": "【南京新闻】世界冠军对战具身智能机器人！东南大学这场羽毛球人机大战结果是……（东大新闻网）"
     },
     {
       "pill": "最新动态",
       "cls": "",
-      "text": "全年10万台冲刺撞上百项标准 人形机器人验收条款改写（同花顺）"
+      "text": "中外专家共议具身智能落地“最后一公里”（北京新闻）"
     },
     {
       "pill": "全球追踪",
       "cls": "amber",
-      "text": "未来5年投入30亿元，北京人形机器人创新中心推出“共生计划”（京报网）"
+      "text": "全球首款缝制人形机器人，何以诞生浙里？（央广网）"
     },
     {
       "pill": "国内量产",
@@ -69,81 +69,81 @@
   "hotNews": [
     {
       "rank": 1,
-      "title": "人形机器人产业新版国家指南发布！上海2028年前推动8000台进工厂",
+      "title": "【南京新闻】世界冠军对战具身智能机器人！东南大学这场羽毛球人机大战结果是……",
       "tag": "行业动态",
-      "source": "上观新闻",
-      "date": "2026.12.19",
+      "source": "东大新闻网",
+      "date": "2026.12.20",
       "heat": 98
     },
     {
       "rank": 2,
-      "title": "全年10万台冲刺撞上百项标准 人形机器人验收条款改写",
+      "title": "中外专家共议具身智能落地“最后一公里”",
       "tag": "行业动态",
-      "source": "同花顺",
-      "date": "2026.12.19",
+      "source": "北京新闻",
+      "date": "2026.12.20",
       "heat": 96
     },
     {
       "rank": 3,
-      "title": "未来5年投入30亿元，北京人形机器人创新中心推出“共生计划”",
+      "title": "全球首款缝制人形机器人，何以诞生浙里？",
       "tag": "行业动态",
-      "source": "京报网",
-      "date": "2026.12.19",
+      "source": "央广网",
+      "date": "2026.12.20",
       "heat": 94
     },
     {
       "rank": 4,
-      "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
-      "tag": "国际产业",
-      "source": "The Robot Report",
-      "date": "2026.12.19",
+      "title": "九部门：到2028年建成系统科学、协调配套的人形机器人产业标准体系",
+      "tag": "行业动态",
+      "source": "财联社",
+      "date": "2026.12.20",
       "heat": 92
     },
     {
       "rank": 5,
-      "title": "九部门发文，人形机器人产业有了“标准路线图”，专家解读",
+      "title": "人形机器人产业标准体系“中国方案”成形",
       "tag": "行业动态",
-      "source": "新京报",
-      "date": "2026.12.18",
+      "source": "21财经",
+      "date": "2026.12.19",
       "heat": 90
     },
     {
       "rank": 6,
-      "title": "《国家人形机器人产业标准体系建设指南（2026版）》印发",
-      "tag": "行业动态",
-      "source": "中国科技网",
-      "date": "2026.12.18",
+      "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
+      "tag": "国际产业",
+      "source": "The Robot Report",
+      "date": "2026.12.19",
       "heat": 88
     },
     {
       "rank": 7,
-      "title": "Physical AI Companies Have Raised $13.9 Billion In 2026, But There Are 3 Problems",
-      "tag": "全球前沿",
-      "source": "Forbes",
+      "title": "九部门发布人形机器人产业标准体系建设指南",
+      "tag": "行业动态",
+      "source": "中国日报网",
       "date": "2026.12.18",
       "heat": 86
     },
     {
       "rank": 8,
-      "title": "Small pipes could be a big business — if Autofac can automate it",
-      "tag": "海外创投",
-      "source": "TechCrunch Robotics",
+      "title": "Top 10 physical AI startups of 2026, from Prometheus to Walden Robotics",
+      "tag": "全球前沿",
+      "source": "Tech Funding News",
       "date": "2026.12.18",
       "heat": 84
     },
     {
       "rank": 9,
-      "title": "CreateMe wants to use robots to change how we make clothes, starting with T-shirts",
-      "tag": "国际产业",
-      "source": "The Robot Report",
+      "title": "Physical AI Companies Have Raised $13.9 Billion In 2026, But There Are 3 Problems",
+      "tag": "全球前沿",
+      "source": "Forbes",
       "date": "2026.12.18",
       "heat": 82
     },
     {
       "rank": 10,
-      "title": "Intel’s VP of robotics on how physical AI can move from demos to deployments",
-      "tag": "国际产业",
-      "source": "The Robot Report",
+      "title": "Small pipes could be a big business — if Autofac can automate it",
+      "tag": "海外创投",
+      "source": "TechCrunch Robotics",
       "date": "2026.12.18",
       "heat": 80
     }

@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-23 15:49 (UTC+8)",
+  "updatedAt": "2026-12-24 15:51 (UTC+8)",
   "marquee": [
     {
       "pill": "今日热点",
       "cls": "cyan",
-      "text": "13:01:19【政策与标准双轮驱动人形机器人产业发展，机器人ETF易方达（159530）昨日“吸金”超1亿元】（财联社）"
+      "text": "主力资金全天净流出10亿元 人形机器人获资金抢筹（东方财富）"
     },
     {
       "pill": "最新动态",
       "cls": "",
-      "text": "心言集团入选“2026中国具身智能产业新锐榜”，用陪伴为科技注入温度（中国经营网）"
+      "text": "日本瑞萨电子与Atom合作开发人形机器人芯片（观点网）"
     },
     {
       "pill": "全球追踪",
       "cls": "amber",
-      "text": "“中国方案”为人形机器人发展打样（新浪军事）"
+      "text": "86支队伍珠海实景打擂！具身智能机器人进厂入家跑园区（21财经）"
     },
     {
       "pill": "国内量产",
@@ -69,81 +69,81 @@
   "hotNews": [
     {
       "rank": 1,
-      "title": "13:01:19【政策与标准双轮驱动人形机器人产业发展，机器人ETF易方达（159530）昨日“吸金”超1亿元】",
+      "title": "主力资金全天净流出10亿元 人形机器人获资金抢筹",
       "tag": "行业动态",
-      "source": "财联社",
-      "date": "2026.12.23",
+      "source": "东方财富",
+      "date": "2026.12.24",
       "heat": 98
     },
     {
       "rank": 2,
-      "title": "心言集团入选“2026中国具身智能产业新锐榜”，用陪伴为科技注入温度",
+      "title": "日本瑞萨电子与Atom合作开发人形机器人芯片",
       "tag": "行业动态",
-      "source": "中国经营网",
-      "date": "2026.12.23",
+      "source": "观点网",
+      "date": "2026.12.24",
       "heat": 96
     },
     {
       "rank": 3,
-      "title": "“中国方案”为人形机器人发展打样",
+      "title": "86支队伍珠海实景打擂！具身智能机器人进厂入家跑园区",
       "tag": "行业动态",
-      "source": "新浪军事",
-      "date": "2026.12.23",
+      "source": "21财经",
+      "date": "2026.12.24",
       "heat": 94
     },
     {
       "rank": 4,
-      "title": "人形机器人概念探底回升 新疆火炬触及涨停",
+      "title": "成都人形机器人创新中心与运机集团签约 推动胶带机巡检机器人规模化落地",
       "tag": "行业动态",
-      "source": "观点网",
-      "date": "2026.12.23",
+      "source": "川观新闻",
+      "date": "2026.12.24",
       "heat": 92
     },
     {
       "rank": 5,
-      "title": "GPT-Ada“炸场” 具身智能步入落地前夜(附股)",
+      "title": "苏昊亮相 GAIR 2026：在具身智能的征途上，以长期主义上下求索",
       "tag": "行业动态",
-      "source": "21财经",
-      "date": "2026.12.23",
+      "source": "雷峰网",
+      "date": "2026.12.24",
       "heat": 90
     },
     {
       "rank": 6,
-      "title": "Varana's Gardner: Israel's $1B AUM fund bets on physical AI for 2027",
-      "tag": "全球前沿",
-      "source": "Dealroom",
-      "date": "2026.12.20",
+      "title": "众擎量产版人形机器人T800完成全球首例三周空翻特技！",
+      "tag": "行业动态",
+      "source": "中国新闻网",
+      "date": "2026.12.24",
       "heat": 88
     },
     {
       "rank": 7,
-      "title": "把手艺变成可训练的数据，CCF具身智能专题交流活动在汉举办",
-      "tag": "行业动态",
-      "source": "武汉市人民政府",
-      "date": "2026.12.20",
+      "title": "Kintai bags €250M, Armenia's physical AI future, and listen to Europe's biggest stories in 2026",
+      "tag": "全球前沿",
+      "source": "Tech.eu",
+      "date": "2026.12.23",
       "heat": 86
     },
     {
       "rank": 8,
-      "title": "Top 10 physical AI startups of 2026, from Prometheus to Walden Robotics",
+      "title": "KT Investment closes record $59.8M fund for AI chips, physical AI",
       "tag": "全球前沿",
-      "source": "Tech Funding News",
-      "date": "2026.12.18",
+      "source": "Dealroom",
+      "date": "2026.12.23",
       "heat": 84
     },
     {
       "rank": 9,
-      "title": "Physical AI Companies Have Raised $13.9 Billion In 2026, But There Are 3 Problems",
+      "title": "LionsBot Raises $84.4M in Series B2 Funding Backed by Freudenberg",
       "tag": "全球前沿",
-      "source": "Forbes",
-      "date": "2026.12.18",
+      "source": "AI Insider",
+      "date": "2026.12.23",
       "heat": 82
     },
     {
       "rank": 10,
-      "title": "Small pipes could be a big business — if Autofac can automate it",
-      "tag": "海外创投",
-      "source": "TechCrunch Robotics",
+      "title": "Physical AI Companies Have Raised $13.9 Billion In 2026, But There Are 3 Problems",
+      "tag": "全球前沿",
+      "source": "Forbes",
       "date": "2026.12.18",
       "heat": 80
     }

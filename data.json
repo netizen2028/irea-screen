@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-25 16:04 (UTC+8)",
+  "updatedAt": "2026-12-26 15:48 (UTC+8)",
   "marquee": [
     {
       "pill": "今日热点",
       "cls": "cyan",
-      "text": "人形机器人概念探底回升 联域股份5天3板（东方财富）"
+      "text": "2026年我国人形机器人出货量占全球九成以上（东方财富）"
     },
     {
       "pill": "最新动态",
       "cls": "",
-      "text": "年度盘点｜具身智能2026：走出问答舒适区，落地究竟走到哪一步？（通信世界网）"
+      "text": "中国向新说丨开局之年具身智能加速落地 以创新赋能千行百业（上观）"
     },
     {
       "pill": "全球追踪",
       "cls": "amber",
-      "text": "人形机器人概念涨势扩大（同花顺财经）"
+      "text": "从业者谈2026：享受具身赛道“推背感”（中证网）"
     },
     {
       "pill": "国内量产",
@@ -69,82 +69,82 @@
   "hotNews": [
     {
       "rank": 1,
-      "title": "人形机器人概念探底回升 联域股份5天3板",
+      "title": "2026年我国人形机器人出货量占全球九成以上",
       "tag": "行业动态",
       "source": "东方财富",
-      "date": "2026.12.25",
+      "date": "2026.12.26",
       "heat": 98
     },
     {
       "rank": 2,
-      "title": "年度盘点｜具身智能2026：走出问答舒适区，落地究竟走到哪一步？",
+      "title": "中国向新说丨开局之年具身智能加速落地 以创新赋能千行百业",
       "tag": "行业动态",
-      "source": "通信世界网",
-      "date": "2026.12.25",
+      "source": "上观",
+      "date": "2026.12.26",
       "heat": 96
     },
     {
       "rank": 3,
-      "title": "人形机器人概念涨势扩大",
+      "title": "从业者谈2026：享受具身赛道“推背感”",
       "tag": "行业动态",
-      "source": "同花顺财经",
-      "date": "2026.12.25",
+      "source": "中证网",
+      "date": "2026.12.26",
       "heat": 94
     },
     {
       "rank": 4,
-      "title": "追觅拟“变卖”旗下人形机器人公司？魔法原子：消息不实",
+      "title": "飞荣达12月25日回应人形机器人话题：围绕具身智能机器人提供多品类产品及解决方案，业务占比较小",
       "tag": "行业动态",
-      "source": "中国经营网",
-      "date": "2026.12.25",
+      "source": "证券之星",
+      "date": "2026.12.26",
       "heat": 92
     },
     {
       "rank": 5,
-      "title": "“人形机器人”年末再度领涨",
-      "tag": "行业动态",
-      "source": "紫牛新闻",
+      "title": "Japan backs Sakana AI with up to $136M for physical AI research",
+      "tag": "全球前沿",
+      "source": "Dealroom",
       "date": "2026.12.25",
       "heat": 90
     },
     {
       "rank": 6,
-      "title": "国家人形机器人产业标准体系建设指南发布",
-      "tag": "行业动态",
-      "source": "法治网",
+      "title": "Moke Robotics Funding: Angel-Plus Round of Hundreds of Millions of Yuan for Embodied AI",
+      "tag": "全球前沿",
+      "source": "AI Funding Tracker",
       "date": "2026.12.25",
       "heat": 88
     },
     {
       "rank": 7,
-      "title": "Physical AI Robotics Startup CMES Robotics Raises USD 22.8M to Expand Dark Factory Business",
+      "title": "Zheng Qinwen's family enters embodied AI via private fund; China's Zhongke Diwuji becomes a unicorn",
       "tag": "全球前沿",
-      "source": "Wowtale",
-      "date": "2026.12.24",
+      "source": "BigGo Finance",
+      "date": "2026.12.25",
       "heat": 86
     },
     {
       "rank": 8,
-      "title": "KT Investment closes record $59.8M fund for AI chips, physical AI",
-      "tag": "全球前沿",
-      "source": "Dealroom",
-      "date": "2026.12.23",
+      "title": "北京具身智能机器人产业发展大会在昌平举办",
+      "tag": "行业动态",
+      "source": "中国科技网",
+      "date": "2026.12.24",
       "heat": 84
     },
     {
       "rank": 9,
-      "title": "LionsBot Raises $84.4M in Series B2 Funding Backed by Freudenberg",
-      "tag": "全球前沿",
-      "source": "AI Insider",
-      "date": "2026.12.23",
+      "title": "河北成安：L3具身智能人形机器人整机制造产线投产_社会纵横",
+      "tag": "行业动态",
+      "source": "人民论坛网",
+      "date": "2026.12.24",
       "heat": 82
     },
     {
       "rank": 10,
-      "title": "Physical AI Companies Have Raised $13.9 Billion In 2026, But There Are 3 Problems",
+      "title": "Italy’s BionIT Labs Raises €6.7M in Funding to Bring Bionic Hand Technology to Robots",
       "tag": "全球前沿",
-      "source": "Forbes",
-      "date": "2026.12.18",
+      "source": "AI Insider",
+      "date": "2026.12.23",
       "heat": 80
     }
   ],

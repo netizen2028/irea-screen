@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-27 15:45 (UTC+8)",
+  "updatedAt": "2026-12-28 16:50 (UTC+8)",
   "marquee": [
     {
       "pill": "今日热点",
       "cls": "cyan",
-      "text": "深圳人形机器人加速跑（新浪财经）"
+      "text": "具身智能2026：泡沫、出清与底牌（21财经）"
     },
     {
       "pill": "最新动态",
       "cls": "",
-      "text": "用机器人造机器人 优必选工业人形机器人突破5000台（驱动之家）"
+      "text": "优必选工业人形机器人累计下线突破5000台（东方财富）"
     },
     {
       "pill": "全球追踪",
       "cls": "amber",
-      "text": "百台机器人大巡游，全球首个大规模具身智能主题乐园迎元旦再升级（上观）"
+      "text": "【法治舆情】加快推动具身智能立法工作（法治网）"
     },
     {
       "pill": "国内量产",
@@ -69,81 +69,81 @@
   "hotNews": [
     {
       "rank": 1,
-      "title": "深圳人形机器人加速跑",
+      "title": "具身智能2026：泡沫、出清与底牌",
       "tag": "行业动态",
-      "source": "新浪财经",
-      "date": "2026.12.27",
+      "source": "21财经",
+      "date": "2026.12.28",
       "heat": 98
     },
     {
       "rank": 2,
-      "title": "用机器人造机器人 优必选工业人形机器人突破5000台",
+      "title": "优必选工业人形机器人累计下线突破5000台",
       "tag": "行业动态",
-      "source": "驱动之家",
-      "date": "2026.12.27",
+      "source": "东方财富",
+      "date": "2026.12.28",
       "heat": 96
     },
     {
       "rank": 3,
-      "title": "百台机器人大巡游，全球首个大规模具身智能主题乐园迎元旦再升级",
+      "title": "【法治舆情】加快推动具身智能立法工作",
       "tag": "行业动态",
-      "source": "上观",
-      "date": "2026.12.27",
+      "source": "法治网",
+      "date": "2026.12.28",
       "heat": 94
     },
     {
       "rank": 4,
-      "title": "一周大涨近40% 人形机器人“卖铲子”概念火了",
+      "title": "广西柳州：第5000台工业人形机器人下线",
       "tag": "行业动态",
-      "source": "东方财富",
-      "date": "2026.12.27",
+      "source": "新华网",
+      "date": "2026.12.28",
       "heat": 92
     },
     {
       "rank": 5,
-      "title": "2026年我国人形机器人出货量占全球九成以上",
+      "title": "日本川崎重工社长桥本康彦：中国人形机器人技术已“达到很高水平”",
       "tag": "行业动态",
-      "source": "央视网",
-      "date": "2026.12.27",
+      "source": "凤凰网",
+      "date": "2026.12.28",
       "heat": 90
     },
     {
       "rank": 6,
-      "title": "Japan backs Sakana AI with up to $136M for physical AI research",
-      "tag": "全球前沿",
-      "source": "Dealroom",
-      "date": "2026.12.25",
+      "title": "中国“人形机器人”走进欧洲汽车工厂（一线探访） --国际",
+      "tag": "行业动态",
+      "source": "人民网",
+      "date": "2026.12.28",
       "heat": 88
     },
     {
       "rank": 7,
-      "title": "Moke Robotics Funding: Angel-Plus Round of Hundreds of Millions of Yuan for Embodied AI",
+      "title": "Japan backs Sakana AI with up to $136M for physical AI research",
       "tag": "全球前沿",
-      "source": "AI Funding Tracker",
+      "source": "Dealroom",
       "date": "2026.12.25",
       "heat": 86
     },
     {
       "rank": 8,
-      "title": "Zheng Qinwen's family enters embodied AI via private fund; China's Zhongke Diwuji becomes a unicorn",
+      "title": "Moke Robotics Funding: Angel-Plus Round of Hundreds of Millions of Yuan for Embodied AI",
       "tag": "全球前沿",
-      "source": "BigGo Finance",
+      "source": "AI Funding Tracker",
       "date": "2026.12.25",
       "heat": 84
     },
     {
       "rank": 9,
-      "title": "Physical AI Robotics Startup CMES Robotics Raises USD 22.8M to Expand Dark Factory Business",
+      "title": "Zheng Qinwen's family enters embodied AI via private fund; China's Zhongke Diwuji becomes a unicorn",
       "tag": "全球前沿",
-      "source": "Wowtale",
-      "date": "2026.12.24",
+      "source": "BigGo Finance",
+      "date": "2026.12.25",
       "heat": 82
     },
     {
       "rank": 10,
-      "title": "河北成安：L3具身智能人形机器人整机制造产线投产_社会纵横",
-      "tag": "行业动态",
-      "source": "人民论坛网",
+      "title": "How Europe’s auto industry fuels humanoid robot growth",
+      "tag": "全球前沿",
+      "source": "Automotive News",
       "date": "2026.12.24",
       "heat": 80
     }

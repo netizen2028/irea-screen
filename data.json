@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-29 16:49 (UTC+8)",
+  "updatedAt": "2026-12-30 16:36 (UTC+8)",
   "marquee": [
     {
       "pill": "今日热点",
       "cls": "cyan",
-      "text": "对话丨人工智能+专业交叉，“抢跑”具身智能新兴赛道（新华网浙江）"
+      "text": "“大脑”有了，“手”跟上了吗？具身智能攻坚“手脑协同”（北京日报）"
     },
     {
       "pill": "最新动态",
       "cls": "",
-      "text": "Ant’s Embodied AI Firm Raises USD899 Million in Funding Round（Yicai Global）"
+      "text": "韩政府率先出台人形机器人安全指南: 科学技术| 焦点新闻（Korea.net）"
     },
     {
       "pill": "全球追踪",
       "cls": "amber",
-      "text": "人形机器人量产前夜：关节模组需求激增，厂商加速扩产与降本（虎嗅网）"
+      "text": "Pebblous Raises 3.2 Billion Won in Bridge Funding for Physical AI Data（매일경제）"
     },
     {
       "pill": "国内量产",
@@ -69,81 +69,81 @@
   "hotNews": [
     {
       "rank": 1,
-      "title": "对话丨人工智能+专业交叉，“抢跑”具身智能新兴赛道",
+      "title": "“大脑”有了，“手”跟上了吗？具身智能攻坚“手脑协同”",
       "tag": "行业动态",
-      "source": "新华网浙江",
-      "date": "2026.12.29",
+      "source": "北京日报",
+      "date": "2026.12.30",
       "heat": 98
     },
     {
       "rank": 2,
-      "title": "Ant’s Embodied AI Firm Raises USD899 Million in Funding Round",
-      "tag": "全球前沿",
-      "source": "Yicai Global",
-      "date": "2026.12.29",
+      "title": "韩政府率先出台人形机器人安全指南: 科学技术| 焦点新闻",
+      "tag": "行业动态",
+      "source": "Korea.net",
+      "date": "2026.12.30",
       "heat": 96
     },
     {
       "rank": 3,
-      "title": "人形机器人量产前夜：关节模组需求激增，厂商加速扩产与降本",
-      "tag": "行业动态",
-      "source": "虎嗅网",
-      "date": "2026.12.29",
+      "title": "Pebblous Raises 3.2 Billion Won in Bridge Funding for Physical AI Data",
+      "tag": "全球前沿",
+      "source": "매일경제",
+      "date": "2026.12.30",
       "heat": 94
     },
     {
       "rank": 4,
-      "title": "为人形机器人产业发展“立标准",
+      "title": "众诚科技在上海成立具身智能科技子公司",
       "tag": "行业动态",
-      "source": "中国新闻网",
-      "date": "2026.12.29",
+      "source": "东方财富",
+      "date": "2026.12.30",
       "heat": 92
     },
     {
       "rank": 5,
-      "title": "从赛场到日常：人形机器人铺展智能新图景",
+      "title": "何小鹏：人形机器人业务利润有望在三至四年内超越汽车",
       "tag": "行业动态",
-      "source": "中国日报网",
-      "date": "2026.12.29",
+      "source": "21财经",
+      "date": "2026.12.30",
       "heat": 90
     },
     {
       "rank": 6,
-      "title": "Ant Lingbo raises 6 billion RMB to accelerate commercialisation of embodied AI",
-      "tag": "全球前沿",
-      "source": "联合早报",
-      "date": "2026.12.29",
+      "title": "10 robotics funding deals worth more than $1B in 2026",
+      "tag": "国际产业",
+      "source": "The Robot Report",
+      "date": "2026.12.30",
       "heat": 88
     },
     {
       "rank": 7,
-      "title": "Ant-backed embodied AI firm Robbyant raises US$896m in first funding round",
-      "tag": "全球前沿",
-      "source": "South China Morning Post",
-      "date": "2026.12.29",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "tag": "海外创投",
+      "source": "TechCrunch Robotics",
+      "date": "2026.12.30",
       "heat": 86
     },
     {
       "rank": 8,
-      "title": "Equirus InnovateX Fund targets 2027 for Physical AI adoption in India",
+      "title": "Ant’s Robbyant Raises $895 Million as Humanoid Robot Funding Slows",
       "tag": "全球前沿",
-      "source": "ET Datacenters",
+      "source": "Caixin Global",
       "date": "2026.12.29",
       "heat": 84
     },
     {
       "rank": 9,
-      "title": "摩尔线程推出具身智能全栈平台MT LambdaX，并成立伙伴联盟",
+      "title": "人形机器人首次“接手”PIPAC高危值守",
       "tag": "行业动态",
-      "source": "东方财富",
+      "source": "中国科技网",
       "date": "2026.12.29",
       "heat": 82
     },
     {
       "rank": 10,
-      "title": "10 most popular robotics stories of 2026",
-      "tag": "国际产业",
-      "source": "The Robot Report",
+      "title": "Ant-backed embodied AI firm Robbyant raises US$896m in first funding round",
+      "tag": "全球前沿",
+      "source": "South China Morning Post",
       "date": "2026.12.29",
       "heat": 80
     }

@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-30 16:36 (UTC+8)",
+  "updatedAt": "2026-12-31 16:34 (UTC+8)",
   "marquee": [
     {
       "pill": "今日热点",
       "cls": "cyan",
-      "text": "“大脑”有了，“手”跟上了吗？具身智能攻坚“手脑协同”（北京日报）"
+      "text": "002164，午后强势涨停！人形机器人概念拉升（证券之星）"
     },
     {
       "pill": "最新动态",
       "cls": "",
-      "text": "韩政府率先出台人形机器人安全指南: 科学技术| 焦点新闻（Korea.net）"
+      "text": "启元机器人与北京大学共建联合实验室，具身智能产学研双平台同步落地（上观）"
     },
     {
       "pill": "全球追踪",
       "cls": "amber",
-      "text": "Pebblous Raises 3.2 Billion Won in Bridge Funding for Physical AI Data（매일경제）"
+      "text": "A股人形机器人板块盘中集体走高，宁波华翔封涨停（中国基金报）"
     },
     {
       "pill": "国内量产",
@@ -69,82 +69,82 @@
   "hotNews": [
     {
       "rank": 1,
-      "title": "“大脑”有了，“手”跟上了吗？具身智能攻坚“手脑协同”",
+      "title": "002164，午后强势涨停！人形机器人概念拉升",
       "tag": "行业动态",
-      "source": "北京日报",
-      "date": "2026.12.30",
+      "source": "证券之星",
+      "date": "2026.12.31",
       "heat": 98
     },
     {
       "rank": 2,
-      "title": "韩政府率先出台人形机器人安全指南: 科学技术| 焦点新闻",
+      "title": "启元机器人与北京大学共建联合实验室，具身智能产学研双平台同步落地",
       "tag": "行业动态",
-      "source": "Korea.net",
-      "date": "2026.12.30",
+      "source": "上观",
+      "date": "2026.12.31",
       "heat": 96
     },
     {
       "rank": 3,
-      "title": "Pebblous Raises 3.2 Billion Won in Bridge Funding for Physical AI Data",
-      "tag": "全球前沿",
-      "source": "매일경제",
-      "date": "2026.12.30",
+      "title": "A股人形机器人板块盘中集体走高，宁波华翔封涨停",
+      "tag": "行业动态",
+      "source": "中国基金报",
+      "date": "2026.12.31",
       "heat": 94
     },
     {
       "rank": 4,
-      "title": "众诚科技在上海成立具身智能科技子公司",
+      "title": "石景山区发布十大物理AI应用场景，推动具身智能落地应用",
       "tag": "行业动态",
-      "source": "东方财富",
-      "date": "2026.12.30",
+      "source": "北京日报",
+      "date": "2026.12.31",
       "heat": 92
     },
     {
       "rank": 5,
-      "title": "何小鹏：人形机器人业务利润有望在三至四年内超越汽车",
+      "title": "具身智能产教融合发展研讨会在广东建院举行",
       "tag": "行业动态",
-      "source": "21财经",
-      "date": "2026.12.30",
+      "source": "新华网广东",
+      "date": "2026.12.31",
       "heat": 90
     },
     {
       "rank": 6,
-      "title": "10 robotics funding deals worth more than $1B in 2026",
-      "tag": "国际产业",
-      "source": "The Robot Report",
-      "date": "2026.12.30",
+      "title": "车间里最后几米，具身智能如何变成生产力",
+      "tag": "行业动态",
+      "source": "央广网",
+      "date": "2026.12.31",
       "heat": 88
     },
     {
       "rank": 7,
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "tag": "海外创投",
-      "source": "TechCrunch Robotics",
-      "date": "2026.12.30",
+      "title": "Humanoid Robot Funding Year in Review 2026",
+      "tag": "全球前沿",
+      "source": "AI Insider",
+      "date": "2026.12.31",
       "heat": 86
     },
     {
       "rank": 8,
-      "title": "Ant’s Robbyant Raises $895 Million as Humanoid Robot Funding Slows",
-      "tag": "全球前沿",
-      "source": "Caixin Global",
-      "date": "2026.12.29",
+      "title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
+      "tag": "国际产业",
+      "source": "The Robot Report",
+      "date": "2026.12.31",
       "heat": 84
     },
     {
       "rank": 9,
-      "title": "人形机器人首次“接手”PIPAC高危值守",
-      "tag": "行业动态",
-      "source": "中国科技网",
-      "date": "2026.12.29",
+      "title": "Physical AI startup Rerun reportedly raises €33 million as valuation nearly triples",
+      "tag": "全球前沿",
+      "source": "EU-Startups",
+      "date": "2026.12.31",
       "heat": 82
     },
     {
       "rank": 10,
-      "title": "Ant-backed embodied AI firm Robbyant raises US$896m in first funding round",
+      "title": "India's deeptech funding in 2026 hits $3.1 bn, physical AI to drive 2027 growth",
       "tag": "全球前沿",
-      "source": "South China Morning Post",
-      "date": "2026.12.29",
+      "source": "ET CIO",
+      "date": "2026.12.30",
       "heat": 80
     }
   ],

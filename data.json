@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2027-01-01 16:53 (UTC+8)",
+  "updatedAt": "2027-01-02 16:28 (UTC+8)",
   "marquee": [
     {
       "pill": "今日热点",
       "cls": "cyan",
-      "text": "机器人化身“小小航海员”，全国首个航海主题具身智能联合体在沪成立（上观）"
+      "text": "吉利拟建三大产业军团并推人形机器人EvaBot（新浪网）"
     },
     {
       "pill": "最新动态",
       "cls": "",
-      "text": "回顾与展望 | 2026年，具身智能告别估值狂热（国际金融报）"
+      "text": "2027具身智能产业竞争重心生变：从拼技术到拼投入产出（东方财富）"
     },
     {
       "pill": "全球追踪",
       "cls": "amber",
-      "text": "特斯拉最新人形机器人踢足球、搬沙发，马斯克称“自主完成任务”（东方财富）"
+      "text": "具身智能2027：热潮能否延续？（ThePaper.cn）"
     },
     {
       "pill": "国内量产",
@@ -69,82 +69,82 @@
   "hotNews": [
     {
       "rank": 1,
-      "title": "机器人化身“小小航海员”，全国首个航海主题具身智能联合体在沪成立",
+      "title": "吉利拟建三大产业军团并推人形机器人EvaBot",
       "tag": "行业动态",
-      "source": "上观",
-      "date": "2027.01.01",
+      "source": "新浪网",
+      "date": "2027.01.02",
       "heat": 98
     },
     {
       "rank": 2,
-      "title": "回顾与展望 | 2026年，具身智能告别估值狂热",
+      "title": "2027具身智能产业竞争重心生变：从拼技术到拼投入产出",
       "tag": "行业动态",
-      "source": "国际金融报",
-      "date": "2027.01.01",
+      "source": "东方财富",
+      "date": "2027.01.02",
       "heat": 96
     },
     {
       "rank": 3,
-      "title": "特斯拉最新人形机器人踢足球、搬沙发，马斯克称“自主完成任务”",
+      "title": "具身智能2027：热潮能否延续？",
       "tag": "行业动态",
-      "source": "东方财富",
-      "date": "2027.01.01",
+      "source": "ThePaper.cn",
+      "date": "2027.01.02",
       "heat": 94
     },
     {
       "rank": 4,
-      "title": "特斯拉第三代人形机器人亮相，晒出3分钟足球单挑实录",
+      "title": "中国航海博物馆、华东师大、启元机器人共建全国首个具身智能创新联合体",
       "tag": "行业动态",
-      "source": "ThePaper.cn",
-      "date": "2027.01.01",
+      "source": "上观",
+      "date": "2027.01.02",
       "heat": 92
     },
     {
       "rank": 5,
-      "title": "虹软科技12月31日回应具身智能话题：视觉底座延伸至具身智能场景，优势体现在端侧感知与多传感器融合",
+      "title": "浙江杭州：人形机器人交警元旦亮相萧山路口",
       "tag": "行业动态",
-      "source": "证券之星",
-      "date": "2027.01.01",
+      "source": "人民网-图片频道",
+      "date": "2027.01.02",
       "heat": 90
     },
     {
       "rank": 6,
-      "title": "具身智能A股“买壳”这一年：442亿浮盈与334万收入",
+      "title": "航海主题具身智能产教融合文博创新联合体发布",
       "tag": "行业动态",
-      "source": "21财经",
-      "date": "2027.01.01",
+      "source": "新华网上海频道",
+      "date": "2027.01.02",
       "heat": 88
     },
     {
       "rank": 7,
-      "title": "Is your organization ready for robots?",
-      "tag": "国际产业",
-      "source": "The Robot Report",
-      "date": "2027.01.01",
+      "title": "SPACs are back, and robot makers are lining up to use them",
+      "tag": "海外创投",
+      "source": "TechCrunch Robotics",
+      "date": "2027.01.02",
       "heat": 86
     },
     {
       "rank": 8,
-      "title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
+      "title": "Is your organization ready for robots?",
       "tag": "国际产业",
       "source": "The Robot Report",
-      "date": "2026.12.31",
+      "date": "2027.01.01",
       "heat": 84
     },
     {
       "rank": 9,
-      "title": "Physical AI startup Rerun reportedly raises €33 million as valuation nearly triples",
-      "tag": "全球前沿",
-      "source": "EU-Startups",
+      "title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
+      "tag": "国际产业",
+      "source": "The Robot Report",
       "date": "2026.12.31",
       "heat": 82
     },
     {
       "rank": 10,
-      "title": "Physical AI Funding Year in Review 2026",
+      "title": "Physical AI startup Rerun reportedly raises €33 million as valuation nearly triples",
       "tag": "全球前沿",
-      "source": "AI Insider",
-      "date": "2026.12.30",
+      "source": "EU-Startups",
+      "date": "2026.12.31",
       "heat": 80
     }
   ],
